@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": "pap_0c9d8zggx9sy",
+      "title": "multiscale understanding of anode-electrolyte interfaces challenges in sulfide-based all-solid-state lithium-metal batteries",
+      "published_at": "2026-02-13",
+      "doi": "10.1021/acsami.5c21798"
+    },
+    {
+      "id": "pap_sng83dswzzp6",
+      "title": "biphasic interfacial engineering of lithium metal anode using zinc nitrate for sulfide-based all-solid-state batteries",
+      "published_at": "2026-10-08",
+      "doi": "10.1016/j.ssi.2026.117342"
+    },
+    {
+      "id": "pap_p5xbe9jscw7g",
+      "title": "materials‐property classification of interlayers for stabilizing lithium metal interfaces in sulfide‐based all‐solid‐state batteries",
+      "published_at": "2026-09-21",
+      "doi": "10.1002/aenm.71612"
+    },
+    {
+      "id": "pap_sc9wbcqppt4h",
+      "title": "physical and interfacial design strategies for high-performance thin lithium metal anodes in sulfide-based all-solid-state batteries",
+      "published_at": "2026-01-01",
+      "doi": "10.3929/ethz-c-000800428"
+    },
+    {
+      "id": "pap_fogxwzgngipc",
+      "title": "interface failure mechanisms and engineering strategies in sulfide and halide solid electrolytes for lithium metal solid-state batteries",
+      "published_at": "2026-09-30",
+      "doi": "10.3389/fbael.2026.1844424"
+    },
+    {
+      "id": "pap_blwovw9e0o0z",
+      "title": "exploring key processing parameters for lithium metal anodes with sulfide solid electrolytes and nickel-rich nmc cathodes in solid-state batteries",
+      "published_at": "2026-04-08",
+      "doi": "10.1016/j.cej.2026.176023"
+    },
+    {
+      "id": "pap_qaxhq4j0m3gz",
+      "title": "interface failure mechanisms and stabilization strategies in sulfide-based all-solid-state lithium batteries",
+      "published_at": "2026-09-29",
+      "doi": "10.54254/2755-2721/2026.37313"
+    },
+    {
+      "id": "pap_73let9zgxxtr",
+      "title": "molecular halofluorocarbon regulation of li metal/li 6 ps 5 cl interfaces through a c 6 f 13 i‐derived lif/lii‐rich interphase",
+      "published_at": "2026-07-13",
+      "doi": "10.1002/cphc.70494"
+    },
+    {
+      "id": "pap_3r1e3pncsv9b",
+      "title": "adsorption‐competition engineered gradient self‐assembled interphase for ultra‐stable sulfide‐based all‐solid‐state batteries",
+      "published_at": "2026-01-10",
+      "doi": "10.1002/adfm.202530992"
+    },
+    {
+      "id": "pap_p2df1vmxurya",
+      "title": "molecular interfacial engineering of sulfide electrolytes via r134a gas–solid reaction toward low-pressure all-solid-state lithium metal batteries",
+      "published_at": "2026-04-09",
+      "doi": "10.1021/acs.energyfuels.6c00914"
+    },
+    {
+      "id": "pap_2v9f2xndvboo",
+      "title": "rational design on sulfide-based solid electrolytes with multi-functional interface for all-solid-state batteries",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-0111891mtgabs"
+    },
+    {
+      "id": "pap_h4hkv6yt9a47",
+      "title": "site‐selective anion‐cation regulation of sulfide electrolyte enables low‐pressure dendrite‐suppressed all‐solid‐state lithium metal batteries",
+      "published_at": "2026-10-07",
+      "doi": "10.1002/anie.3893843"
+    },
+    {
+      "id": "pap_iscj5gymq4ga",
+      "title": "pressure-related challenges and strategic approaches in lithium metal sulfide all-solid-state batteries.",
+      "published_at": "2026-07-03",
+      "doi": "10.1002/chem.71292"
+    },
+    {
+      "id": "pap_f6cnnbyjmg8u",
+      "title": "chemomechanically adaptive mxene–si–ag dual‐seed interlayer enabling low‐pressure sulfide all‐solid‐state batteries",
+      "published_at": "2026-08-15",
+      "doi": "10.1002/aenm.71461"
+    },
+    {
+      "id": "pap_wetn9fi14jnt",
+      "title": "dynamic redox control through charge compensation enables a structurally adaptive interphase for stable li metal anodes",
+      "published_at": "2026-08-25",
+      "doi": "10.1021/acsnano.6c10445"
+    },
+    {
+      "id": "pap_hipdci2ehfvn",
+      "title": "facile mechanical refinement of sulfide solid electrolytes for stable all-solid-state li metal batteries",
+      "published_at": "2026-08-07",
+      "doi": "10.1038/s41467-026-76505-4"
+    },
+    {
+      "id": "pap_i9ukatrjwgeg",
+      "title": "interfacial enhancement of an iodide–oxide–sulfide solid electrolyte for long-life all-solid-state lithium metal batteries",
+      "published_at": "2026-10-05",
+      "doi": "10.1021/acsomega.6c05347"
+    },
+    {
+      "id": "pap_gdsfeymx0o4z",
+      "title": "enhanced li stripping/plating performance enabled by tin-indium double interlayers in sulfide-based all-solid-state li metal batteries",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-013462mtgabs"
+    },
+    {
+      "id": "pap_nosh3flhzj8y",
+      "title": "origins of li 2 s‐rich layer formation at li 6 ps 5 cl|li interface: insights from first‐principles simulations",
+      "published_at": "2026-04-27",
+      "doi": "10.1002/batt.202600008"
+    },
+    {
+      "id": "pap_to5box99pipk",
+      "title": "sulfide solid electrolytes for all-solid-state lithium batteries: classification, synthesis, moisture stability, interfacial engineering, and scalable manufacturing",
+      "published_at": "2026-09-22",
+      "doi": "10.1016/j.est.2026.124675"
+    },
+    {
+      "id": "pap_q3av7mzlh22s",
+      "title": "nitrogen‐deficient graphitic carbon nitride for superior all‐solid‐state sulfide‐based lithium metal batteries",
+      "published_at": "2026-02-12",
+      "doi": "10.1002/adfm.202531222"
+    },
+    {
+      "id": "pap_avourjhibw6m",
+      "title": "mechanistic insights into electro-chemo-mechanical degradation in sulfide-based all-solid-state batteries through multimodal operando characterization",
+      "published_at": "2026-01-01",
+      "doi": "10.3929/ethz-c-000800816"
+    },
+    {
+      "id": "pap_pay2d5zebbzf",
+      "title": "grain−boundary electronic insulation and interfacial self−passivation synergistic strategy for high−performance all−solid−state lithium batteries",
+      "published_at": "2026-09-10",
+      "doi": "10.1002/smll.75699"
+    },
+    {
+      "id": "pap_wk07uis4bqc6",
+      "title": "interfacial tuning of sulfohalide electrolytes by libf4 for stable lithium metal batteries",
+      "published_at": "2026-07-01",
+      "doi": "10.3390/molecules31132313"
+    },
+    {
+      "id": "pap_45z6om1vdxjx",
+      "title": "interface stability and kinetics of sulfide electrolytes in all‐solid‐state batteries",
+      "published_at": "2026-04-10",
+      "doi": "10.1002/anie.202519663"
+    },
+    {
+      "id": "pap_q3ipjvcqpeyt",
+      "title": "atomistic insights into the chemical stability and ionic transport at li-metal/li-argyrodite interfaces",
+      "published_at": "2026-01-01",
+      "doi": "10.1039/d6ta00922k"
+    },
+    {
+      "id": "pap_ssb1io3h1rvy",
+      "title": "reversible ion transport through an irreversibly percolating li 2 s interphase at the li/li 6 ps 5 cl interface",
+      "published_at": "2026-10-08",
+      "doi": "10.26434/chemrxiv.15010110/v1"
+    },
+    {
+      "id": "pap_j1q5vb82k6mf",
+      "title": "multilayer sulfide‐electrolyte engineering stabilizes interfaces for long‐cycling, wide‐temperature lithium–organic solid‐state batteries",
+      "published_at": "2026-01-12",
+      "doi": "10.1002/ange.202524363"
+    },
+    {
+      "id": "pap_n1o44fge4cq5",
+      "title": "in situ grown multi‐functional siloxane‐based organic–inorganic hybrid matrix toward robust sulfide‐lithium metal interface for all‐solid‐state batteries",
+      "published_at": "2026-02-27",
+      "doi": "10.1002/adfm.202532071"
+    },
+    {
+      "id": "pap_kylte1vg54qr",
+      "title": "visualizing lithium deposition stabilized by indium interlayer in anode-less solid-state batteries via laboratory x-ray computed tomography",
+      "published_at": "2026-04-15",
+      "doi": "10.1016/j.ensm.2026.105099"
+    },
+    {
+      "id": "pap_1wmtbhd80bvg",
+      "title": "li-in-s composite foil with built-in electric fields to stabilize li/li6ps5cl interface for long-life all-solid-state batteries",
+      "published_at": "2026-06-05",
+      "doi": "10.1038/s41467-026-74049-1"
+    },
+    {
+      "id": "pap_n78oefwzpb12",
+      "title": "correlative operando x-ray imaging and diffraction revealing mechanical failure pathways in lithium metal sulfide-based all-solid-state batteries",
+      "published_at": "2026-06-22",
+      "doi": "10.26434/chemrxiv.15004995/v1"
+    },
+    {
+      "id": "pap_be90ezalsapk",
+      "title": "self-constructed functional anode for sulfide all-solid-state lithium batteries with ultrahigh critical current density",
+      "published_at": "2026-04-09",
+      "doi": "10.1016/j.esen.2026.100060"
+    },
+    {
+      "id": "pap_tdaxxv4z04ca",
+      "title": "enabling moisture and interfacial stability in sulfide solid electrolytes via a processable organic coating strategy for high-voltage all-solid-state batteries.",
+      "published_at": "2026-06-30",
+      "doi": "10.1002/anie.9983580"
+    },
+    {
+      "id": "pap_vedpdu827x2r",
+      "title": "in-situ xps and tof-sims visualization of borohydride-stabilized interphases in argyrodite solid-state electrolytes",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-013340mtgabs"
+    },
+    {
+      "id": "pap_t1up6oz3l66n",
+      "title": "chemomechanically tuned li–in/sn intermetallic anodes for sulfide ssbs: composition–transport coupling and pressure-stabilized interfaces",
+      "published_at": null,
+      "doi": "10.63282/3050-922x.ijeret-v7i1p109"
+    },
+    {
+      "id": "pap_yn837i7fofl8",
+      "title": "solid state battery fabrication and development",
+      "published_at": "2026-04-03",
+      "doi": "10.7302/dspace/29188"
+    },
+    {
+      "id": "pap_bfgtya5q90j6",
+      "title": "deciphering interfacial challenges for li metal anodes across liquid and solid state batteries",
+      "published_at": "2026-08-26",
+      "doi": "10.1016/j.ensm.2026.105481"
+    },
+    {
+      "id": "pap_lihs9uyuhke3",
+      "title": "interfacial instability and induced safety failure mechanisms in sulfide solid electrolytes",
+      "published_at": "2026-09-01",
+      "doi": "10.3390/batteries12090332"
+    },
+    {
+      "id": "pap_srhp297m7dqr",
+      "title": "in situ synthesis of li 3 ps 4 solid electrolyte films via sulfur-rich anodization for all-solid-state lithium–sulfur batteries",
+      "published_at": "2026-03-10",
+      "doi": "10.1021/acsnano.5c20137"
+    },
+    {
+      "id": "pap_vdv5bhmj6uu2",
+      "title": "grenzflächenstabilität und kinetik von sulfidbasierten festelektrolyten in festkörperbatterien",
+      "published_at": "2026-04-13",
+      "doi": "10.1002/ange.202519663"
+    },
+    {
+      "id": "pap_3phspd1djgwp",
+      "title": "improving li dendrite tolerance of sulfide solid state electrolyte separators through microstructure and interface optimization",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-014532mtgabs"
+    },
+    {
+      "id": "pap_xri7uujf1nd0",
+      "title": "toward 400 wh/kg sulfide-based all-solid-state lithium metal batteries: from interfacial failure mechanisms to pouch cell integration.",
+      "published_at": "2026-07-03",
+      "doi": "10.1021/acsami.6c08575"
+    },
+    {
+      "id": "pap_sb609zt3hwbj",
+      "title": "molecular interfacial regulators enable stable sulfide electrolytes for high‐performance all‐solid‐state batteries",
+      "published_at": "2026-07-09",
+      "doi": "10.1002/aenm.71258"
+    },
+    {
+      "id": "pap_hmzjwqz9c2gg",
+      "title": "mechanically robust sulfide electrolyte membrane featuring in situ dendrite depletion for high‐stability all‐solid‐state lithium metal batteries",
+      "published_at": "2026-09-12",
+      "doi": "10.1002/aenm.71576"
+    },
+    {
+      "id": "pap_pnxce33a8wva",
+      "title": "gradient borohydride-sulfide hybrid electrolyte enabling interfacial isolation in high-performance solid-state li–se batteries",
+      "published_at": "2026-01-13",
+      "doi": "10.1021/acssuschemeng.5c11416"
+    },
+    {
+      "id": "pap_vghtjdjyvzb5",
+      "title": "constructing zero-external-pressure high-performance sulfide all-solid-state pouch cells via asymmetric interfacial electrophilicity",
+      "published_at": "2026-08-14",
+      "doi": "10.1126/sciadv.aef7800"
+    },
+    {
+      "id": "pap_3sqw1gg37tw1",
+      "title": "symmetric dual-interphase design enables stable lithium-metal anodes for high rate ultrahigh-nickel all-solid-state batteries",
+      "published_at": "2026-01-01",
+      "doi": "10.1039/d6sc06840e"
+    },
+    {
+      "id": "pap_2nig4zt8za3w",
+      "title": "sulfide-based all-solid-state lithium batteries: interfacial challenges and electrode design",
+      "published_at": "2026-07-28",
+      "doi": "10.1016/j.nxener.2026.100847"
+    },
+    {
+      "id": "pap_eotzsapxxbxi",
+      "title": "dual thermal stabilization toward highly safe and durable all‐solid‐state lithium metal batteries based on sulfide electrolytes",
+      "published_at": "2026-07-23",
+      "doi": "10.1002/ange.1775824"
+    },
+    {
+      "id": "pap_raarnjp6pdce",
+      "title": "interfacial engineering of nanostructured solid electrolytes for high-stability all-solid-state lithium batteries",
+      "published_at": "2026-09-01",
+      "doi": "10.5281/zenodo.22694201"
+    },
+    {
+      "id": "pap_japz7lpd34hk",
+      "title": "research progress of inorganic solid electrolytes in all-solid-state lithium metal batteries",
+      "published_at": "2026-03-31",
+      "doi": "10.54097/xt0n0k31"
+    },
+    {
+      "id": "pap_oemvr4i4ntrv",
+      "title": "sulfur-doped li 2 ohcl antiperovskite electrolyte for stabilizing the solid electrolyte interphase in solid-state lithium-metal batteries",
+      "published_at": "2026-05-06",
+      "doi": "10.1021/acsenergylett.6c00619"
+    },
+    {
+      "id": "pap_i4bxtg87iura",
+      "title": "anode‐free all‐solid‐state batteries: understanding limitations and charting a path to enhanced performance",
+      "published_at": "2026-06-02",
+      "doi": "10.1002/smll.74019"
+    },
+    {
+      "id": "pap_1zuxbnp7kxkq",
+      "title": "silicon‐based anodes for sulfide solid‐state batteries: failure mechanisms and multiscale design strategies",
+      "published_at": "2026-05-12",
+      "doi": "10.1002/aenm.71065"
+    },
+    {
+      "id": "pap_bz4m2royfpdh",
+      "title": "in situ construction of a li 2 s/li x sn mixed conductive interlayer for dendrite‐free garnet‐based solid‐state lithium metal batteries",
+      "published_at": "2026-07-13",
+      "doi": "10.1002/smll.74533"
+    },
+    {
+      "id": "pap_xdb18hzc9xu7",
+      "title": "emerging materials for next-generation energy storage: a roadmap to solid-state and beyond",
+      "published_at": "2026-03-26",
+      "doi": "10.1016/j.nxener.2026.100588"
+    },
+    {
+      "id": "pap_f888kxcloi5x",
+      "title": "thermo-electrochemical instability of solid-solid interfaces and architectures",
+      "published_at": "2026-04-28",
+      "doi": "10.25394/pgs.32085318"
+    },
+    {
+      "id": "pap_xk8shyt35ulb",
+      "title": "interlayer‐driven interfacial stabilization in solid electrolytes for lithium batteries: promises and challenges",
+      "published_at": "2026-05-06",
+      "doi": "10.1002/cssc.70673"
+    },
+    {
+      "id": "pap_8qvjjdn4ezmf",
+      "title": "harnessing high‐pressure co 2 for molecular‐scale interfacial engineering in sulfide‐based all‑solid‑state lithium metal batteries",
+      "published_at": "2026-05-29",
+      "doi": "10.1002/adma.73554"
+    },
+    {
+      "id": "pap_xk6jrdcqrg56",
+      "title": "lithium alloying strategies for anode/solid‐state electrolyte interface engineering in solid‐state lithium metal batteries",
+      "published_at": "2026-05-25",
+      "doi": "10.1002/batt.70333"
+    },
+    {
+      "id": "pap_nal3xupcns6d",
+      "title": "self‐limiting covalent ligation mechanism enabling anomalously high interfacial compatibility in organic‐in‐sulfide all‐solid‐state lithium batteries",
+      "published_at": "2026-05-26",
+      "doi": "10.1002/anie.9377760"
+    },
+    {
+      "id": "pap_b0dt0a7244rw",
+      "title": "effect of carbon interlayer preconditioning on in-situ plated lithium metal stability in anode-free solid-state batteries",
+      "published_at": "2026-06-21",
+      "doi": "10.1016/j.electacta.2026.149375"
+    },
+    {
+      "id": "pap_5c8z0dduoo8c",
+      "title": "sei formation in sulfide-based solid-state batteries: influence of contact conditions on impedance-derived interphase growth kinetics",
+      "published_at": "2026-06-04",
+      "doi": "10.1021/acsami.6c07844"
+    },
+    {
+      "id": "pap_lao90e7wmhwn",
+      "title": "chemomechanical degradation at inorganic solid electrolyte-lithium metal interfaces",
+      "published_at": "2026-06-30",
+      "doi": "10.1007/s11340-026-01342-x"
+    },
+    {
+      "id": "pap_fx4suvfpufkm",
+      "title": "overcoming the interface bottleneck in solid‐state batteries: electrolyte design, interface engineering, and computational discovery",
+      "published_at": "2026-07-01",
+      "doi": "10.1002/bte2.70137"
+    },
+    {
+      "id": "pap_uyt0dbiceojh",
+      "title": "dual thermal stabilization toward highly safe and durable all‐solid‐state lithium metal batteries based on sulfide electrolytes",
+      "published_at": "2026-07-21",
+      "doi": "10.1002/anie.1775824"
+    },
+    {
+      "id": "pap_c9xpd1re46ph",
+      "title": "stabilizing solid-state battery interfaces with a polyelectrolyte complex nanocoating",
+      "published_at": "2026-08-03",
+      "doi": "10.1021/acsnano.6c05725"
+    },
+    {
+      "id": "pap_ok4ga0jpxsvo",
+      "title": "pressure-regulated mechanochemistry at lithium metal-sulfide electrolyte interfaces",
+      "published_at": "2026-09-01",
+      "doi": "10.48550/arxiv.2609.01088"
+    },
+    {
+      "id": "pap_gkz3xd97rewv",
+      "title": "site‐selective anion‐cation regulation of sulfide electrolyte enables low‐pressure dendrite‐suppressed all‐solid‐state lithium metal batteries",
+      "published_at": "2026-10-06",
+      "doi": "10.1002/ange.3893843"
+    },
+    {
+      "id": "pap_9b9k0ek5pmmd",
+      "title": "correlating the interfacial chemistries with ion conduction and lithium deactivation in hybrid solid electrolytes",
+      "published_at": "2026-01-01",
+      "doi": "10.1002/eem2.70196"
+    },
+    {
+      "id": "pap_05q29f2cbb2h",
+      "title": "electro-chemo-mechanical coupling in composite cathodes of sulfide-based all-solid-state batteries: pathways, degradation, and design rules.",
+      "published_at": "2026-02-13",
+      "doi": "10.1002/advs.202524187"
+    },
+    {
+      "id": "pap_p6twpzy4hwfw",
+      "title": "an air‐stable and electrode‐compatible lithium superionic conductor",
+      "published_at": "2026-04-15",
+      "doi": "10.1002/smll.73352"
+    },
+    {
+      "id": "pap_3r9dc5hlq9c9",
+      "title": "structural design principles for minimal‐volume‐change anodes in next‐generation sulfide solid‐state batteries",
+      "published_at": "2026-04-28",
+      "doi": "10.1002/kin.70061"
+    },
+    {
+      "id": "pap_jyxgddg5h9xx",
+      "title": "atomic-scale mechanisms of interphase formation at lithium–glassy sulfide electrolyte interfaces",
+      "published_at": "2026-01-01",
+      "doi": "10.1039/d6ta01253a"
+    },
+    {
+      "id": "pap_h3hodekddna2",
+      "title": "electrochemically induced interphase by complex hydride anions in argyrodite solid electrolytes for stable lithium metal all‐solid‐state batteries",
+      "published_at": "2026-05-09",
+      "doi": "10.1002/advs.75514"
+    },
+    {
+      "id": "pap_aq4a8ci88t4e",
+      "title": "unraveling stepwise pressure effects on interfacial structure and electrochemical dynamics in sulfide-based all-solid-state lithium batteries",
+      "published_at": "2026-06-10",
+      "doi": "10.1016/j.jcis.2026.140917"
+    },
+    {
+      "id": "pap_4tx176i99t95",
+      "title": "improving the cyclability of bismuth fluoride cathode by oxygen-doping in sulfide all solid-state lithium metal batteries",
+      "published_at": "2026-07-19",
+      "doi": "10.22541/authorea.15006251/v1"
+    },
+    {
+      "id": "pap_x22asv0ix5tg",
+      "title": "enabling moisture and interfacial stability in sulfide solid electrolytes via a processable organic coating strategy for high‐voltage all‐solid‐state batteries",
+      "published_at": "2026-06-30",
+      "doi": "10.1002/ange.9983580"
+    },
+    {
+      "id": "pap_i9zo0794k9nb",
+      "title": "unraveling the dual role of li3p at the li/li6ps5cl interface: first-principles insights into electronic self-confinement and fast ion transport",
+      "published_at": "2026-07-27",
+      "doi": "10.1021/acs.jpcc.6c03055"
+    },
+    {
+      "id": "pap_904gcoos6aaj",
+      "title": "solid-state batteries at the interface frontier: materials, architectures, and sustainable pathways toward safe high-energy storage — a systematic review and meta-analytical perspective",
+      "published_at": "2026-06-01",
+      "doi": "10.25163/primeasia.7110769"
+    },
+    {
+      "id": "pap_bbyx555b8oof",
+      "title": "electrochemical and spectroscopic evaluation of li7si2s7i solid electrolyte in all-solid-state batteries",
+      "published_at": "2026-08-28",
+      "doi": "10.1021/acsaem.6c01833"
+    },
+    {
+      "id": "pap_rwkkjw1bqsy6",
+      "title": "tailoring local anion chemistry affinity enables stable halide–sulfide interfaces and fast ion transport in dual‐electrolyte all‐solid‐state batteries",
+      "published_at": "2026-09-21",
+      "doi": "10.1002/ange.5372994"
+    },
+    {
+      "id": "pap_syiaw4wdbk7a",
+      "title": "stabilization of lithium metal anodes in sulfide-based all-solid-state batteries: interfacial challenges and multiscale engineering strategies",
+      "published_at": "2026-01-01",
+      "doi": "10.1039/d6eb00180g"
+    },
+    {
+      "id": "pap_yy1kwrn08thf",
+      "title": "exploring stacking pressure-induced mechanical failure of a ni-rich cathode in sulfide solid-state batteries.",
+      "published_at": "2026-01-12",
+      "doi": "10.1039/d5sc09321j"
+    },
+    {
+      "id": "pap_cmsoj6csvtto",
+      "title": "molding of li$_{5.5}$ps$_{4.5}$cl$_{1.5}$ particles based on regulating li$^+$ transport for all‐solid‐state li metal battery",
+      "published_at": "2026-01-01",
+      "doi": "10.5445/ir/1000189169"
+    },
+    {
+      "id": "pap_2n6qrl8bmt9z",
+      "title": "stable catholyte interface enables practical operation of sulfide‐based all‐solid‐state li metal batteries (adv. energy mater. 7/2026)",
+      "published_at": "2026-02-01",
+      "doi": "10.1002/aenm.70572"
+    },
+    {
+      "id": "pap_0oqilyrvfh13",
+      "title": "moisture stability and interfacial compatibility of surface engineered argyrodite-type solid electrolytes for all-solid-state lithium batteries",
+      "published_at": "2026-02-27",
+      "doi": "10.33961/jecst.2025.00990"
+    },
+    {
+      "id": "pap_xzlnakbbwyil",
+      "title": "bulk-to-interface fluorination for stable and low-pressure all-solid-state lithium metal batteries",
+      "published_at": "2026-05-14",
+      "doi": "10.1038/s41467-026-73012-4"
+    },
+    {
+      "id": "pap_njzentk2avpv",
+      "title": "air stability of sulfide solid electrolytes: from theoretical insights to practical solutions",
+      "published_at": "2026-05-01",
+      "doi": "10.1002/eem2.70357"
+    },
+    {
+      "id": "pap_7zyglymns2h4",
+      "title": "a microscopic view of diffusion and failure mechanisms of lithium anodes in solid-state batteries",
+      "published_at": "2026-05-07",
+      "doi": "10.1016/j.esci.2026.100589"
+    },
+    {
+      "id": "pap_8qp237ij9yq4",
+      "title": "self‐limiting covalent ligation mechanism enabling anomalously high interfacial compatibility in organic‐in‐sulfide all‐solid‐state lithium batteries",
+      "published_at": "2026-05-26",
+      "doi": "10.1002/ange.9377760"
+    },
+    {
+      "id": "pap_tkojta0hw80s",
+      "title": "interfacial electronic structure regulation via dual built‐in electric fields in sulfide solid electrolytes",
+      "published_at": "2026-07-20",
+      "doi": "10.1002/adfm.77180"
+    },
+    {
+      "id": "pap_pbpjwyfszcgd",
+      "title": "(invited)\n stabilizing sulfide solid electrolyte interfaces for solid-state sodium metal batteries",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-012181mtgabs"
+    },
+    {
+      "id": "pap_lhb6rj8i686q",
+      "title": "challenges and design strategies for solid electrolytes in all-solid-state batteries: a bibliometric and critical review",
+      "published_at": "2026-09-15",
+      "doi": "10.54254/2755-2721/2026.36731"
+    },
+    {
+      "id": "pap_e1sji6puhbak",
+      "title": "work function-tunable li–ag alloy anodes for modulating interface barriers in sulfide-based solid-state batteries",
+      "published_at": "2026-09-04",
+      "doi": "10.1063/5.0346342"
+    },
+    {
+      "id": "pap_wxq0p5u0tfkj",
+      "title": "interface challenges and engineering strategies in sulfide solid electrolyte-based all-solid-state lithium–sulfur batteries",
+      "published_at": "2026-09-15",
+      "doi": "10.54254/2755-2721/2026.36782"
+    },
+    {
+      "id": "pap_iz9o5qfdixrc",
+      "title": "study on modeling and evolution characteristics of lithium plating in all-solid-state lithium batteries under high-rate charging",
+      "published_at": "2026-08-01",
+      "doi": "10.1109/mesa70578.2026.11684077"
+    },
+    {
+      "id": "pap_xbize933qfp3",
+      "title": "unraveling lithium dynamics in solid electrolyte interphase: from graph contrastive learning to transport pathways",
+      "published_at": "2026-09-09",
+      "doi": "10.1021/acs.jctc.6c00987"
+    },
+    {
+      "id": "pap_wsbqiemcbo2z",
+      "title": "binder‐free, self‐supporting, and highly conductive sulfide electrolytes enabling superior anode stability (adv. mater. 18/2026)",
+      "published_at": "2026-03-01",
+      "doi": "10.1002/adma.72683"
+    }
+  ]
+}

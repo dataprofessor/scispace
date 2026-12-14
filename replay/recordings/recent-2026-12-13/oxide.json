@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": "pap_c8wjx0qrauve",
+      "title": "ultrasonic welding of garnet solid electrolytes to lithium metal: achieving intimate interfacial contact in seconds",
+      "published_at": "2026-03-01",
+      "doi": "10.1002/sstr.202500866"
+    },
+    {
+      "id": "pap_60wdpaw04tnb",
+      "title": "llzo‐based solid‐state lithium metal batteries: electrolyte regulation and interface optimization strategies",
+      "published_at": "2026-09-01",
+      "doi": "10.1002/asia.70899"
+    },
+    {
+      "id": "pap_5yneuobreeg7",
+      "title": "dft study of interfacial stability enhancement between solid electrolyte and li metal anode in li-ion batteries",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-013441mtgabs"
+    },
+    {
+      "id": "pap_3ndg2ma9foxr",
+      "title": "janus-particle-based composite solid electrolytes with a root-soil interlocking architecture",
+      "published_at": "2026-07-01",
+      "doi": "10.26599/nr.2026.94909055"
+    },
+    {
+      "id": "pap_vw2l93hbkr5t",
+      "title": "entropy-driven multi-dopant synergy enables robust li|llzo interfaces",
+      "published_at": "2026-08-06",
+      "doi": "10.26434/chemrxiv.15007100/v1"
+    },
+    {
+      "id": "pap_v6nn2dgscjmx",
+      "title": "enhanced high-voltage and li metal interfacial stability of al-doped llzo solid electrolytes via pe-ald al2o3 nanocoating",
+      "published_at": "2026-06-24",
+      "doi": "10.3390/inorganics14070170"
+    },
+    {
+      "id": "pap_n2cupp9g70yo",
+      "title": "chemo-mechanical evolution of anode-electrolyte interfaces in solid-state li-metal batteries using computational modelling",
+      "published_at": "2026-01-26",
+      "doi": "10.5281/zenodo.18372509"
+    },
+    {
+      "id": "pap_oou4jlgk2nmw",
+      "title": "processing–microstructure–interface relation in garnet‐type llzo: from powder synthesis to polymer–ceramic architectures",
+      "published_at": "2026-09-16",
+      "doi": "10.1111/ijac.70281"
+    },
+    {
+      "id": "pap_utn4eal4wrls",
+      "title": "chemo-mechanical evolution of anode-electrolyte interfaces in solid-state li-metal batteries using computational modelling",
+      "published_at": "2026-01-26",
+      "doi": "10.5281/zenodo.18372510"
+    },
+    {
+      "id": "pap_oqj44si3v5zz",
+      "title": "three‐dimensional high‐efficiency superlithiophilic interface toward air‐stable garnet‐based all‐solid‐state lithium metal batteries",
+      "published_at": "2026-04-23",
+      "doi": "10.1002/smll.73502"
+    },
+    {
+      "id": "pap_j9axl7a71ika",
+      "title": "machine learning assisted molecular dynamics of charge-transfer mechanisms at li/ga-doped li$_7$la$_3$zr$_2$o$_{12}$ (llzo) interfaces",
+      "published_at": "2026-06-05",
+      "doi": "10.48550/arxiv.2606.07772"
+    },
+    {
+      "id": "pap_bz4m2royfpdh",
+      "title": "in situ construction of a li 2 s/li x sn mixed conductive interlayer for dendrite‐free garnet‐based solid‐state lithium metal batteries",
+      "published_at": "2026-07-13",
+      "doi": "10.1002/smll.74533"
+    },
+    {
+      "id": "pap_vezl9ix326as",
+      "title": "gradient composite anode enabling stable interfaces in garnet‐based solid‐state lithium‐metal batteries",
+      "published_at": "2026-03-02",
+      "doi": "10.1002/adfm.202532193"
+    },
+    {
+      "id": "pap_28sqmoy3mfz0",
+      "title": "research progress and prospect of solid electrolyte garnet-type li7la3zr2o12",
+      "published_at": "2026-05-29",
+      "doi": "10.3390/inorganics14060148"
+    },
+    {
+      "id": "pap_i2gfww20x8f6",
+      "title": "evolution of the electrochemically active interface between a li-metal anode and a single-crystal llzo under mechanical loads",
+      "published_at": "2026-07-21",
+      "doi": "10.1021/acsaem.6c00908"
+    },
+    {
+      "id": "pap_eg6t0jj31a4v",
+      "title": "mxene‐modulated garnet electrolyte interface for uniform li flux and dendrite‐free solid‐state lithium metal batteries",
+      "published_at": "2026-06-01",
+      "doi": "10.1002/batt.70361"
+    },
+    {
+      "id": "pap_nby44ukbwnce",
+      "title": "in situ formation of the li\n 3\n bi alloy phase interface for robust garnet solid‐state lithium batteries",
+      "published_at": "2026-03-30",
+      "doi": "10.1002/rar2.70226"
+    },
+    {
+      "id": "pap_1ave8cz75lwb",
+      "title": "facilely constructing li 3 p/fe dual-conductive interface for high-performance garnet-based solid-state lithium metal batteries",
+      "published_at": "2026-05-26",
+      "doi": "10.1021/acsami.5c25615"
+    },
+    {
+      "id": "pap_7hbr6v3m2icc",
+      "title": "garnet‐induced amorphization of fluoride solid electrolyte interlayer enables high‐voltage and large‐capacity lithium metal solid‐state batteries",
+      "published_at": "2026-08-04",
+      "doi": "10.1002/aenm.71375"
+    },
+    {
+      "id": "pap_pq5bpcyhswcz",
+      "title": "in-situ-polymerized interface modulation drives spark-plasma-sintered garnet electrolyte-based solid-state lithium metal batteries",
+      "published_at": "2026-07-29",
+      "doi": "10.1021/acs.energyfuels.6c01670"
+    },
+    {
+      "id": "pap_jkjy35v1srsv",
+      "title": "mechano‐electrochemical coupling enabled by triple‐gradient interface engineered garnet for durable all‐solid‐state lithium metal batteries",
+      "published_at": "2026-06-11",
+      "doi": "10.1002/smll.74173"
+    },
+    {
+      "id": "pap_o5ly65e6zki3",
+      "title": "lithium dendrite growth mechanisms and inhibition strategies in garnet-type solid-state electrolytes: a review.",
+      "published_at": "2026-01-23",
+      "doi": "10.1002/smll.202513300"
+    },
+    {
+      "id": "pap_ixxoi23ury59",
+      "title": "cover feature: ultrasonic welding of garnet solid electrolytes to lithium metal: achieving intimate interfacial contact in seconds (small struct. 4/2026)",
+      "published_at": "2026-04-01",
+      "doi": "10.1002/sstr.70426"
+    },
+    {
+      "id": "pap_x0u82fjax33z",
+      "title": "mixed conducting interlayer with self-regulating electronic/ionic conductivity for li-metal solid state batteries",
+      "published_at": "2026-08-11",
+      "doi": "10.1016/j.cej.2026.180525"
+    },
+    {
+      "id": "pap_f1kl2r4ni65a",
+      "title": "a systematic investigation of bulk and lateral lithium-ion transport, and of charge-transfer impedance at the lithium–garnet solid electrolyte interface",
+      "published_at": "2026-01-01",
+      "doi": "10.1039/d6ta04197c"
+    },
+    {
+      "id": "pap_f6xftnj3z9aj",
+      "title": "phosphating‐silane modification realizes ideal ceramic fillers for durable and conductive composite solid electrolytes",
+      "published_at": "2026-02-01",
+      "doi": "10.1002/adfm.202532132"
+    },
+    {
+      "id": "pap_6rvqp9i7jcbc",
+      "title": "tailoring li–al–o interphases in garnet-type solid-state electrolytes via powder atomic layer deposition",
+      "published_at": "2026-03-25",
+      "doi": "10.1021/acsami.5c23254"
+    },
+    {
+      "id": "pap_85dugf2fb0b5",
+      "title": "the importance of doping elements on improving the interphase properties of garnet-type solid electrolytes with a lithium metal anode",
+      "published_at": "2026-06-10",
+      "doi": "10.1021/acs.jpcc.6c01037"
+    },
+    {
+      "id": "pap_e1ltpwxrbob9",
+      "title": "regulating bulk transport via a li 3 p/li‐cu bicontinuous ionic‐electronic conducting network: a fundamental strategy toward long‐cycling garnet‐based solid‐state lithium metal batteries",
+      "published_at": "2026-06-09",
+      "doi": "10.1002/adfm.76463"
+    },
+    {
+      "id": "pap_ye2a4bft6mjt",
+      "title": "surface‐functionalized llzo‐incorporated multilayer composite solid electrolytes for dendrite suppression and efficient ionic conduction in lithium–metal batteries",
+      "published_at": "2026-06-25",
+      "doi": "10.1002/adma.73879"
+    },
+    {
+      "id": "pap_57hjp30z7wki",
+      "title": "dual-interfacial engineering via lipf6 treatment: eradicating li2co3 on llzto and regulating sei for high-voltage solid-state batteries.",
+      "published_at": "2026-03-02",
+      "doi": "10.1039/d6nr00022c"
+    },
+    {
+      "id": "pap_un1by61p4y4s",
+      "title": "mechanically driven li dendrite penetration in garnet solid electrolyte",
+      "published_at": "2026-04-22",
+      "doi": "10.1038/s41586-026-10415-9"
+    },
+    {
+      "id": "pap_z2vmdpcah4y3",
+      "title": "tracing proton-lithium exchange and coincident surface contaminant decomposition upon heating of li + -conductive garnet phase powders",
+      "published_at": "2026-03-05",
+      "doi": "10.26434/chemrxiv.15000655/v1"
+    },
+    {
+      "id": "pap_iammja29h5nv",
+      "title": "engineering durable interphases: composite solid electrolyte membrane incorporating silicon-doped garnet-type li7la3zr2o12 (si-llzo) filler and dual-salt-added lifepo4 functional cathode for solid-state lithium metal batteries (sslmbs)",
+      "published_at": "2026-08-10",
+      "doi": "10.1016/j.est.2026.123738"
+    },
+    {
+      "id": "pap_8kl33mvpiu0w",
+      "title": "electrochemical properties of interface-modified li-metal all-solid-state batteries: li/llzto/lvo cell.",
+      "published_at": "2026-01-22",
+      "doi": "10.1021/acsami.5c21304"
+    },
+    {
+      "id": "pap_beptihjta6ze",
+      "title": "in situ lithium compensation driven grain boundary engineering for garnet based solid state electrolytes",
+      "published_at": "2026-09-30",
+      "doi": "10.1002/adsu.70666"
+    },
+    {
+      "id": "pap_oytok5h12dzh",
+      "title": "structure–conductivity correlation and phase evolution mechanism in llzo‐based solid electrolytes",
+      "published_at": "2026-04-01",
+      "doi": "10.1002/pssb.202500615"
+    },
+    {
+      "id": "pap_p8eolzvr3rep",
+      "title": "li 2 o-assisted sintering strategy toward dense garnet-type solid electrolytes for high-performance all-solid-state li-metal batteries",
+      "published_at": "2026-06-01",
+      "doi": "10.26599/nr.2026.94908943"
+    },
+    {
+      "id": "pap_5oy0z4bf1vkk",
+      "title": "crystallographically guided discovery of li-rich garnet solid electrolytes for all-solid-state batteries",
+      "published_at": "2026-01-12",
+      "doi": "10.1021/acsaem.5c03384"
+    },
+    {
+      "id": "pap_bnpk0dxy6jmu",
+      "title": "gibbs free energy‐driven li– <scp> mgf <sub>2</sub> </scp> composite anodes for stable solid‐state lithium batteries",
+      "published_at": "2026-02-11",
+      "doi": "10.1002/eem2.70312"
+    },
+    {
+      "id": "pap_owll3kon06xd",
+      "title": "electrolyte engineering and solid electrolyte strategies for enabling lithium-metal batteries",
+      "published_at": "2026-01-01",
+      "doi": "10.18154/rwth-2026-04396"
+    },
+    {
+      "id": "pap_oksc0t6dpb70",
+      "title": "molecular bridging of ceramic–polymer interfaces enables fast ion transport and long‐life solid‐state lithium metal batteries",
+      "published_at": "2026-09-08",
+      "doi": "10.1002/adfm.78321"
+    },
+    {
+      "id": "pap_pebel34lv2n1",
+      "title": "interfacial molecular welding via passivation‐triggered fluoropolymerization: boosting li + conduction and stabilizing dual electrode interfaces for solid‐state lithium metal batteries",
+      "published_at": "2026-03-11",
+      "doi": "10.1002/adfm.202523355"
+    },
+    {
+      "id": "pap_n0pyvabdywqs",
+      "title": "polyhedral engineering in garnet solid electrolytes via equimolar co-doping for enhanced ionic conductivity",
+      "published_at": "2026-07-29",
+      "doi": "10.1016/j.susmat.2026.e02180"
+    },
+    {
+      "id": "pap_cvyc8drm51rv",
+      "title": "ba, nb co‐doped\n llzo\n reinforced\n peo\n composite solid electrolyte for high‐performance solid‐state lithium batteries",
+      "published_at": "2026-02-12",
+      "doi": "10.1002/app.70571"
+    },
+    {
+      "id": "pap_raarnjp6pdce",
+      "title": "interfacial engineering of nanostructured solid electrolytes for high-stability all-solid-state lithium batteries",
+      "published_at": "2026-09-01",
+      "doi": "10.5281/zenodo.22694201"
+    },
+    {
+      "id": "pap_e6oybotg3iev",
+      "title": "influence of sintering temperature on the performance of garnet-based all-solid-state li-metal batteries",
+      "published_at": "2026-03-25",
+      "doi": "10.1016/j.jpowsour.2026.239958"
+    },
+    {
+      "id": "pap_qh5oxxau327f",
+      "title": "nanocrystalline lco/llzo composite cathode films for solid state batteries",
+      "published_at": "2026-08-25",
+      "doi": "10.1002/aenm.71490"
+    },
+    {
+      "id": "pap_r85mix7rdu1i",
+      "title": "improved cycling stability and lithium utilization in trilayer al-llzo revealed by electrochemical cycling performance",
+      "published_at": "2026-03-23",
+      "doi": "10.48550/arxiv.2603.21578"
+    },
+    {
+      "id": "pap_b1ljdjmn9aqb",
+      "title": "vacancy‐suppressed garnet electrolytes for durable solid‐state batteries",
+      "published_at": "2026-03-03",
+      "doi": "10.1002/advs.202522562"
+    },
+    {
+      "id": "pap_8szj20butj15",
+      "title": "nuclear reaction analysis (nra) of al-doped lithium lanthanum zirconium oxide (li7la3zr2o12) solid electrolyte synthesized using the electrospinning technique",
+      "published_at": "2026-06-02",
+      "doi": "10.3390/electrochem7020013"
+    },
+    {
+      "id": "pap_9qqyz1q4fh1u",
+      "title": "tailoring li–al–o interphases in garnet-type solid-state electrolytes via powder atomic layer deposition",
+      "published_at": "2026-01-01",
+      "doi": "10.34734/fzj-2026-02318"
+    },
+    {
+      "id": "pap_vtv0i1tijzo2",
+      "title": "transient polarization and dendrite initiation dynamics in solid-state electrolytes",
+      "published_at": "2026-06-16",
+      "doi": "10.7936/11f7-5543"
+    },
+    {
+      "id": "pap_ukleuwshe5dm",
+      "title": "influence of sintering temperature on the performance of garnet-based all-solid-state li-metal batteries",
+      "published_at": "2026-01-01",
+      "doi": "10.34734/fzj-2026-02346"
+    },
+    {
+      "id": "pap_jlvu3j5aj2zn",
+      "title": "improving ion transport and cycling stability of polymer electrolytes by combining ionic liquids and garnet-type ceramic fillers for lithium metal batteries",
+      "published_at": "2026-07-21",
+      "doi": "10.1016/j.est.2026.123701"
+    },
+    {
+      "id": "pap_f6xx1cvai76y",
+      "title": "interfacial degradation in all-solid-state batteries in atomic scale using machine learning force fields",
+      "published_at": "2026-07-28",
+      "doi": "10.2172/3389250"
+    },
+    {
+      "id": "pap_f03a6nhmq28x",
+      "title": "trace high‐concentration electrolyte enables bilateral interfacial stability for layered‐cathode based solid‐state batteries",
+      "published_at": "2026-07-22",
+      "doi": "10.1002/adfm.77282"
+    },
+    {
+      "id": "pap_dunmoszwereb",
+      "title": "interfacial degradation in all-solid-state batteries in atomic scale using machine learning force fields",
+      "published_at": "2026-07-28",
+      "doi": "10.2172/3389310"
+    },
+    {
+      "id": "pap_qx1oqt15p29y",
+      "title": "(\n invited\n ) grain boundary zirconia-modified garnet solid-state electrolyte",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-014556mtgabs"
+    },
+    {
+      "id": "pap_a9z7t39j5uov",
+      "title": "llzo solid electrolytes in all-solid-state lithium batteries",
+      "published_at": "2026-10-08",
+      "doi": "10.54254/2755-2721/2026.37453"
+    },
+    {
+      "id": "pap_c8z17ir7w0fb",
+      "title": "high-rate performance solid-state lithium batteries achieved by infiltrating a single-layer llzo scaffold",
+      "published_at": "2026-01-01",
+      "doi": "10.25673/122223"
+    },
+    {
+      "id": "pap_ydf2r9dlhb06",
+      "title": "<i>in situ</i> investigation of li permeation through grain boundaries in garnet-based solid electrolytes",
+      "published_at": "2026-01-01",
+      "doi": "10.1039/d5ta09003b"
+    },
+    {
+      "id": "pap_yg840ow5vmtg",
+      "title": "lithium-ion surface diffusion and tantalum redox phenomena in rf sputtered llzto thin films: insights from surface chemistry by xps",
+      "published_at": "2026-03-30",
+      "doi": "10.1016/j.vacuum.2026.115313"
+    },
+    {
+      "id": "pap_4myc0zcz075m",
+      "title": "plasticizer‐assisted garnet llzo integration in tpu‐based solid composite electrolytes for high‐performance solid‐state lithium metal batteries",
+      "published_at": "2026-03-01",
+      "doi": "10.1002/batt.202500435"
+    },
+    {
+      "id": "pap_yyykdt6ahirf",
+      "title": "intergranular to transgranular lithium filamentation in a garnet solid-state electrolyte",
+      "published_at": "2026-01-01",
+      "doi": "10.1039/d6ta00099a"
+    },
+    {
+      "id": "pap_yedxtq5t6q50",
+      "title": "conformal hetero-electrolyte interface between soft oxyhalides and garnet enables low-pressure lithium-reservoir-free solid-state batteries",
+      "published_at": "2026-01-01",
+      "doi": "10.1039/d5ee07777j"
+    },
+    {
+      "id": "pap_tnbqdcb3ufcs",
+      "title": "solid-state electrolyte for lithium-ion batteries",
+      "published_at": "2026-04-01",
+      "doi": "10.1088/1742-6596/3221/1/012018"
+    },
+    {
+      "id": "pap_sriisc8pt0sa",
+      "title": "lithionic applications of garnet solid electrolytes enhanced by surface micropatterning",
+      "published_at": "2026-06-29",
+      "doi": "10.1021/acsenergylett.6c01542"
+    },
+    {
+      "id": "pap_tmisvt9odbk9",
+      "title": "interphase activators for continuous li⁺ transport in garnet-polymer composite solid electrolytes at room temperature",
+      "published_at": "2026-06-16",
+      "doi": "10.1016/j.scib.2026.06.039"
+    },
+    {
+      "id": "pap_h4nhpa2dyhcr",
+      "title": "(\n invited\n ) reducing interfacial resistance of all-solid-state batteries using thiol-functional polymers",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-01341566mtgabs"
+    },
+    {
+      "id": "pap_3608l0ltalto",
+      "title": "mechanically driven li dendrite penetration: a new perspective on resolving the “soft‐penetrates‐hard” paradox",
+      "published_at": "2026-08-28",
+      "doi": "10.1002/rar2.70589"
+    },
+    {
+      "id": "pap_tj7ur93qwywg",
+      "title": "quantification of contaminants and proton exchange in garnet phase powders and their impact on li+ transport in hybrid electrolytes",
+      "published_at": "2026-10-06",
+      "doi": "10.1021/acsami.6c14944"
+    },
+    {
+      "id": "pap_fx97fpsflcle",
+      "title": "impact of shape defects in llzo on premature cell shorting",
+      "published_at": "2026-01-29",
+      "doi": "10.1021/acsaem.5c03660"
+    },
+    {
+      "id": "pap_8gavcokxack3",
+      "title": "a salt-templated ultrathin porous quasi-solid-state electrolyte enabling high-voltage lithium metal batteries",
+      "published_at": "2026-03-30",
+      "doi": "10.1149/1945-7111/ae58f7"
+    },
+    {
+      "id": "pap_c7xwlkf8fcqn",
+      "title": "high‐reversibility li‐fef 3 conversion batteries benefiting from interface welding of garnet electrolyte via strong‐acid‐weak‐base salt hydrolysis cleaning",
+      "published_at": "2026-02-25",
+      "doi": "10.1002/adfm.202521411"
+    },
+    {
+      "id": "pap_5710dikhdiwj",
+      "title": "review of oxide li-ion conductors for all-solid-state li-ion batteries",
+      "published_at": "2026-04-10",
+      "doi": "10.1007/s42864-026-00376-x"
+    },
+    {
+      "id": "pap_xk6mdc42e4au",
+      "title": "mitigation strategies for li2co3 contamination in garnet-type solid-state electrolytes: formation mechanisms and interfacial engineering",
+      "published_at": null,
+      "doi": "10.1039/d5sc09699e"
+    },
+    {
+      "id": "pap_ubizwg4n7abo",
+      "title": "toward cryogenic lithium metal batteries: an attempt with eu doped llzo gel composite electrolytes",
+      "published_at": "2026-04-06",
+      "doi": "10.1021/acsaem.6c00201"
+    },
+    {
+      "id": "pap_z78wo29rdvf1",
+      "title": "atomic-scale study of the influence of grain boundary defects in polycrystalline oxide solid-state electrolytes on li-ion conductivity",
+      "published_at": "2026-01-01",
+      "doi": "10.1039/d6cp00695g"
+    },
+    {
+      "id": "pap_sffwbzfj09xk",
+      "title": "unlock the potential of li7la3zr2o12 solid-state electrolytes for all-solid-state batteries",
+      "published_at": "2026-06-24",
+      "doi": "10.26190/unsworks/32427"
+    },
+    {
+      "id": "pap_7gdvhv1wc2ea",
+      "title": "electrical performance and battery cell integration of multielement solid electrolytes",
+      "published_at": "2026-06-09",
+      "doi": "10.26083/tuda-8112"
+    },
+    {
+      "id": "pap_46fd8zr9gacf",
+      "title": "surface flaw controlled li dendrite initiation in garnet solid electrolyte",
+      "published_at": "2026-08-26",
+      "doi": "10.26434/chemrxiv.15007887/v1"
+    },
+    {
+      "id": "pap_dxeusw30v06u",
+      "title": "hotspot to homogeneous: amorphous interfacial current redistribution enables stable solid-state lithium-metal batteries",
+      "published_at": "2026-08-27",
+      "doi": "10.1007/s40820-026-02347-w"
+    },
+    {
+      "id": "pap_iel4w3wqcwht",
+      "title": "ga/ta dual substituted li7la3zr2o12 electrolyte for li-ion batteries",
+      "published_at": "2026-09-10",
+      "doi": "10.1016/j.jpowsour.2026.241315"
+    },
+    {
+      "id": "pap_keh1jngy3jxa",
+      "title": "phase stability and electrochemical performance of la-site-doped li6la3zr0.5nb0.5ta0.5hf0.5o12 high-entropy garnets.",
+      "published_at": "2026-01-15",
+      "doi": "10.1021/acs.inorgchem.5c05633"
+    },
+    {
+      "id": "pap_r2mmdgb2ap5a",
+      "title": "effects of fe/ mo co-doping on the structure and ionic conductivity of garnet-type li7la3zr2o12 solid-state electrolyte",
+      "published_at": "2026-03-04",
+      "doi": "10.1016/j.jpowsour.2026.239762"
+    },
+    {
+      "id": "pap_japz7lpd34hk",
+      "title": "research progress of inorganic solid electrolytes in all-solid-state lithium metal batteries",
+      "published_at": "2026-03-31",
+      "doi": "10.54097/xt0n0k31"
+    },
+    {
+      "id": "pap_wi4nn5xcfubg",
+      "title": "highly conductive, ceramic‐rich hybrid ionogel electrolytes for room‐temperature li‐metal batteries",
+      "published_at": "2026-02-03",
+      "doi": "10.1002/celc.202500411"
+    },
+    {
+      "id": "pap_ji26d2xwvjq9",
+      "title": "nbo2-derived nb substitution in garnet-type li7la3zr2o12: structural stabilization and local electronic structure revealed by experimental xps and theoretical xafs",
+      "published_at": "2026-06-01",
+      "doi": "10.1016/j.mtcomm.2026.115570"
+    },
+    {
+      "id": "pap_phv14qybcqhb",
+      "title": "solid-state battery interface engineering through sintering additives for li-garnet electrolyte and composite cathode",
+      "published_at": "2026-07-24",
+      "doi": "10.1021/acsaem.6c01097"
+    },
+    {
+      "id": "pap_czmr1r7ffmjw",
+      "title": "fluorinated garnet: benchmarking li-ion conductivity through structure-transport correlations and trade-offs",
+      "published_at": null,
+      "doi": "10.1039/d5ta06593c"
+    },
+    {
+      "id": "pap_l8ckuxqisi9w",
+      "title": "direct oxygen incorporation to trigger a li2o-rich solid interphase for uniform lithium deposition",
+      "published_at": "2026-07-24",
+      "doi": "10.1016/j.jechem.2026.07.032"
+    },
+    {
+      "id": "pap_0yv5wr35gv80",
+      "title": "(\n invited\n ) “lithium-free” anode solid-state batteries enabled by 3d structured mixed ionic electronic conducting garnet",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-014537mtgabs"
+    },
+    {
+      "id": "pap_bfgtya5q90j6",
+      "title": "deciphering interfacial challenges for li metal anodes across liquid and solid state batteries",
+      "published_at": "2026-08-26",
+      "doi": "10.1016/j.ensm.2026.105481"
+    },
+    {
+      "id": "pap_jn2g1xehbm26",
+      "title": "from interface engineering to recycling-oriented design: a review of oxide-based all-solid-state batteries",
+      "published_at": "2026-09-23",
+      "doi": "10.1016/j.est.2026.124767"
+    },
+    {
+      "id": "pap_eay4yv2ltf6o",
+      "title": "silver‐decorated graphene mediates “lithiene” structured interlayers for ultrafast lithium transport in solid‐state batteries",
+      "published_at": "2026-09-20",
+      "doi": "10.1002/sus2.70098"
+    },
+    {
+      "id": "pap_8t89p5ku3i8g",
+      "title": "effect analysis of lithium precursor on cost-effective production of li6.4la3zr1.4ta0.6o12 solid electrolytes",
+      "published_at": "2026-01-19",
+      "doi": "10.1007/s43207-026-00584-8"
+    },
+    {
+      "id": "pap_8jv5alw9anr5",
+      "title": "sol–gel-derived ge-substituted llzo ceramic coatings on lithium-rich layered oxide cathodes for improved interfacial stability",
+      "published_at": "2026-01-28",
+      "doi": "10.3390/gels12020114"
+    },
+    {
+      "id": "pap_xdb18hzc9xu7",
+      "title": "emerging materials for next-generation energy storage: a roadmap to solid-state and beyond",
+      "published_at": "2026-03-26",
+      "doi": "10.1016/j.nxener.2026.100588"
+    },
+    {
+      "id": "pap_cc5ncvhqkcnn",
+      "title": "synthesis of li6.4la3zr1.4ta0.6o12-incorporated composite gel electrolytes via competitive anion anchoring for dual-interface stabilization in lithium metal batteries",
+      "published_at": "2026-03-28",
+      "doi": "10.3390/gels12040283"
+    }
+  ]
+}

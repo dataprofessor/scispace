@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "saved": "2026-12-14T04:11:34.419449+00:00",
+  "searches": 0,
+  "event_count": 5135,
+  "event_gaps": 0,
+  "terminal_event": false,
+  "checksums": {
+    "answer.md": "647d0900fb3cd7956338dccefab18188e32ee07e199ddf6d5ad863177bcae247",
+    "artifacts/01-rd_brief_solid_state_li_metal.md": "9b240682a2ddbe8f2f6f3dfb0930766daecab40569e413f775fbf1a71961d3b7",
+    "artifacts/02-rd_brief_evidence_table.csv": "346feff47905a0b41a8f72a9add70c436a4841e241a999cf9b6c0f58427400a8",
+    "create-request.json": "ce95cd99ec353b77079e7a88ab4153c46071d62b8df26396b6ed45830d03c46e",
+    "create.json": "52de51866a1a8088a129924fee19c48c17409a865975eb24ab9350d8a7b72742",
+    "events.jsonl": "a8329b75f1d942197a67132ba637bf328ada2638261febeb7c343506a4013b51",
+    "journal_article-meta.json": "059c1973978bc09ea55500864c570244df947ee3e08c7499b1f21dc3fbcaf7d4",
+    "journal_article-request.json": "aaf5de74e80ddf02b4027eb7fe87254e9f9459bee099c81e3261fb18856ceea2",
+    "journal_article.json": "52d3bb418c6db7d00756d2a09793e10f605c6ecf805be23d8abb8f908afb1b4a",
+    "settings.json": "35adacd591174be226752afb2b7bf116fd6dc8797ecddc694e355882c8608de0",
+    "sources.json": "28285cae0970de82296fbb34496a48d9f1541be2d1cb6b28e81852d24ed20173",
+    "task.json": "41c4f901adcd7dafef0c9df8d4555584bfa72918016aaf487c6bd477f058d105"
+  }
+}

@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": "pap_xzlnakbbwyil",
+      "title": "bulk-to-interface fluorination for stable and low-pressure all-solid-state lithium metal batteries",
+      "published_at": "2026-05-14",
+      "doi": "10.1038/s41467-026-73012-4"
+    },
+    {
+      "id": "pap_8gydi1k5ql8b",
+      "title": "pouch versus press cells—how cell configuration dictates low-pressure performance in sulfide solid-state batteries",
+      "published_at": "2026-08-31",
+      "doi": "10.1149/1945-7111/aea0a2"
+    },
+    {
+      "id": "pap_vghtjdjyvzb5",
+      "title": "constructing zero-external-pressure high-performance sulfide all-solid-state pouch cells via asymmetric interfacial electrophilicity",
+      "published_at": "2026-08-14",
+      "doi": "10.1126/sciadv.aef7800"
+    },
+    {
+      "id": "pap_uosxm2a1h3ff",
+      "title": "lightweight all‐solid‐state pouch cells freed from high stack pressure",
+      "published_at": "2026-08-04",
+      "doi": "10.1002/adma.74465"
+    },
+    {
+      "id": "pap_y545vsobtkxb",
+      "title": "cell and interface design strategies for low-pressure operation of solid-state batteries",
+      "published_at": "2026-08-28",
+      "doi": "10.1016/j.jechem.2026.08.036"
+    },
+    {
+      "id": "pap_dbw3t2af9s19",
+      "title": "chemo-mechanical failure and reinforcement of solid electrolyte films for practical all-solid-state li metal pouch cells.",
+      "published_at": "2026-02-18",
+      "doi": "10.1002/adma.202518655"
+    },
+    {
+      "id": "pap_hipdci2ehfvn",
+      "title": "facile mechanical refinement of sulfide solid electrolytes for stable all-solid-state li metal batteries",
+      "published_at": "2026-08-07",
+      "doi": "10.1038/s41467-026-76505-4"
+    },
+    {
+      "id": "pap_edkisafiyysb",
+      "title": "lamination pressure governs the effectiveness of sn buffer layers in low-pressure all-solid-state lithium metal batteries",
+      "published_at": "2026-09-29",
+      "doi": "10.1021/acsenergylett.6c02381"
+    },
+    {
+      "id": "pap_kok6j7plcg13",
+      "title": "perspective on material design and interface engineering toward low‐stack‐pressure all‐solid‐state lithium batteries",
+      "published_at": "2026-05-11",
+      "doi": "10.1002/adma.73342"
+    },
+    {
+      "id": "pap_f6cnnbyjmg8u",
+      "title": "chemomechanically adaptive mxene–si–ag dual‐seed interlayer enabling low‐pressure sulfide all‐solid‐state batteries",
+      "published_at": "2026-08-15",
+      "doi": "10.1002/aenm.71461"
+    },
+    {
+      "id": "pap_k8j5961cpce9",
+      "title": "breaking lithium embrittlement in alloy anodes enables low‐stack‐pressure all‐solid‐state batteries",
+      "published_at": "2026-10-08",
+      "doi": "10.1002/adma.75337"
+    },
+    {
+      "id": "pap_gkz3xd97rewv",
+      "title": "site‐selective anion‐cation regulation of sulfide electrolyte enables low‐pressure dendrite‐suppressed all‐solid‐state lithium metal batteries",
+      "published_at": "2026-10-06",
+      "doi": "10.1002/ange.3893843"
+    },
+    {
+      "id": "pap_muhwj6mh4hv4",
+      "title": "mechanically adaptive polyrotaxane interlayers for low‐pressure high energy density sulfide‐based all‐solid‐state batteries",
+      "published_at": "2026-05-15",
+      "doi": "10.1002/anie.9531460"
+    },
+    {
+      "id": "pap_n8sj22pz5j1l",
+      "title": "a highly utilized and practical lithium-sulfur positive electrode enabled in all-solid-state batteries",
+      "published_at": "2026-02-27",
+      "doi": "10.1038/s41467-026-69750-0"
+    },
+    {
+      "id": "pap_xmb900lsgsnv",
+      "title": "chemical bonding interface enables lithium batteries to operate under near‐vacuum conditions",
+      "published_at": "2026-09-20",
+      "doi": "10.1002/aenm.71584"
+    },
+    {
+      "id": "pap_wx9up13xaa9d",
+      "title": "powdery oxychloride solid electrolytes enabling low-pressure all-solid-state batteries",
+      "published_at": "2026-01-01",
+      "doi": "10.1039/d6ta03308c"
+    },
+    {
+      "id": "pap_h4hkv6yt9a47",
+      "title": "site‐selective anion‐cation regulation of sulfide electrolyte enables low‐pressure dendrite‐suppressed all‐solid‐state lithium metal batteries",
+      "published_at": "2026-10-07",
+      "doi": "10.1002/anie.3893843"
+    },
+    {
+      "id": "pap_dm5d2nshstpd",
+      "title": "a paradigm shift in anode-free lithium metal battery: pressure-activated solid-state interfaces for high-rate desolvated cation diffusion.",
+      "published_at": "2026-02-11",
+      "doi": "10.1002/adma.202518037"
+    },
+    {
+      "id": "pap_4bchdesqmfkt",
+      "title": "ionic elastomer interface for low‐pressure and durable all‐solid‐state batteries",
+      "published_at": "2026-04-21",
+      "doi": "10.1002/aenm.202504652"
+    },
+    {
+      "id": "pap_p2df1vmxurya",
+      "title": "molecular interfacial engineering of sulfide electrolytes via r134a gas–solid reaction toward low-pressure all-solid-state lithium metal batteries",
+      "published_at": "2026-04-09",
+      "doi": "10.1021/acs.energyfuels.6c00914"
+    },
+    {
+      "id": "pap_8rkwcxscdoen",
+      "title": "a lithium superionic conductor softened by nonmetal-chlorine chemical bonds",
+      "published_at": "2026-06-29",
+      "doi": "10.1021/jacs.6c01556"
+    },
+    {
+      "id": "pap_kzln2qmn9a57",
+      "title": "low‐pressure all‐solid‐state lithium–sulfur batteries: challenges and design principles",
+      "published_at": "2026-09-30",
+      "doi": "10.1002/idm2.70086"
+    },
+    {
+      "id": "pap_aqlzsb8wj95d",
+      "title": "enabling low‐stack‐pressure silicon‐based all‐solid‐state batteries: mechanisms, materials and manufacturing",
+      "published_at": "2026-07-01",
+      "doi": "10.1002/idm2.70068"
+    },
+    {
+      "id": "pap_f52kmzekyzj9",
+      "title": "self-adaptive interfacial glue for low-pressure sulfide-based all-solid-state lithium metal batteries",
+      "published_at": null,
+      "doi": "10.1039/d5ee06207a"
+    },
+    {
+      "id": "pap_n7hzdlvl9qkn",
+      "title": "reliable and reusable all‐solid‐state contact‐type pre‐lithiation platform for high‐performance all‐solid‐state batteries",
+      "published_at": "2026-07-08",
+      "doi": "10.1002/adma.74035"
+    },
+    {
+      "id": "pap_q3gigexxa0fx",
+      "title": "design principles for alloy-anode-based low-stack-pressure solid-state batteries.",
+      "published_at": "2026-08-03",
+      "doi": "10.1002/advs.76946"
+    },
+    {
+      "id": "pap_j2b1i6p9gkva",
+      "title": "adaptive voiding enables interfacial morphological control at low stack pressure in solid-state batteries",
+      "published_at": "2026-09-16",
+      "doi": "10.26434/chemrxiv.15000881/v2"
+    },
+    {
+      "id": "pap_q9j54w10rszp",
+      "title": "realizing ≥99.9% li plating/stripping coulombic efficiency in a solid-state li metal battery via constant interfacial contact-targeted zero-volume-change host design",
+      "published_at": "2026-03-02",
+      "doi": "10.1021/acsnano.5c18814"
+    },
+    {
+      "id": "pap_9iry3xierkty",
+      "title": "design strategy for sheet‐type composite electrodes in all‐solid‐state batteries operable under minimal stack pressure enabled by cold isostatic pressing",
+      "published_at": "2026-03-10",
+      "doi": "10.1002/celc.202500463"
+    },
+    {
+      "id": "pap_bpr5fdrpu3b2",
+      "title": "polymer-based strategies for high-energy-density lithium batteries",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-0111887mtgabs"
+    },
+    {
+      "id": "pap_e113rzdy281b",
+      "title": "adaptive voiding enables interfacial morphological control at low stack pressure in solid-state batteries",
+      "published_at": "2026-03-13",
+      "doi": "10.26434/chemrxiv.15000881/v1"
+    },
+    {
+      "id": "pap_e2qzvv5fu1ce",
+      "title": "a highly adhesive binder enables sulfide‐based all‐solid‐state batteries with high cycling stability at low stack pressure",
+      "published_at": "2026-04-08",
+      "doi": "10.1002/smll.73346"
+    },
+    {
+      "id": "pap_n0vhswdva0h8",
+      "title": "stable and low‐pressure anode‐free all‐solid‐state li–s batteries enabled by reaction‐derived nanocrystalline‐amorphous li 2 s cathodes and deformable sodium current collectors",
+      "published_at": "2026-08-19",
+      "doi": "10.1002/aenm.71471"
+    },
+    {
+      "id": "pap_blwovw9e0o0z",
+      "title": "exploring key processing parameters for lithium metal anodes with sulfide solid electrolytes and nickel-rich nmc cathodes in solid-state batteries",
+      "published_at": "2026-04-08",
+      "doi": "10.1016/j.cej.2026.176023"
+    },
+    {
+      "id": "pap_zw0wp7nxlu85",
+      "title": "breaking energy density‐stress trade‐off in anode‐free lithium pouch cells",
+      "published_at": "2026-06-08",
+      "doi": "10.1002/adma.73652"
+    },
+    {
+      "id": "pap_gm1k2pi0c9aj",
+      "title": "fracture mechanics favors lower-than-expected stack pressures in halide solidstate batteries",
+      "published_at": "2026-09-21",
+      "doi": "10.26434/chemrxiv.15009212/v1"
+    },
+    {
+      "id": "pap_37a2jvio4tkl",
+      "title": "effect of binders in composite solid electrolytes on electrode‐electrolyte contact for low‐operating‐pressure all‐solid‐state batteries",
+      "published_at": "2026-05-27",
+      "doi": "10.1002/adfm.76163"
+    },
+    {
+      "id": "pap_640uwbd6voft",
+      "title": "correlating volume expansion and cycle life in anode-free lithium-metal pouch cells",
+      "published_at": "2026-05-24",
+      "doi": "10.1016/j.esen.2026.100076"
+    },
+    {
+      "id": "pap_syz5muzcja4q",
+      "title": "electro-chemo-mechanical coupling in all-solid-state lithium metal batteries: from stress generation to failure mitigation",
+      "published_at": "2026-10-03",
+      "doi": "10.3390/batteries12100392"
+    },
+    {
+      "id": "pap_4i4v6i401zxz",
+      "title": "pressure as a hidden constraint in all-solid-state batteries: engineering pathways toward low-pressure and scalable operation",
+      "published_at": "2026-01-01",
+      "doi": "10.1039/d6ta04573a"
+    },
+    {
+      "id": "pap_sdww7884r4qm",
+      "title": "(invited)\n stack pressure matters: understanding and mitigating pressure requirements in solid-state batteries",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-01392032mtgabs"
+    },
+    {
+      "id": "pap_9zf19bs6snii",
+      "title": "unlocking low-pressure operation in solid-state batteries: a mechanistic model revealing the critical role of cathode compliance",
+      "published_at": "2026-09-10",
+      "doi": "10.1016/j.jpowsour.2026.241481"
+    },
+    {
+      "id": "pap_xri7uujf1nd0",
+      "title": "toward 400 wh/kg sulfide-based all-solid-state lithium metal batteries: from interfacial failure mechanisms to pouch cell integration.",
+      "published_at": "2026-07-03",
+      "doi": "10.1021/acsami.6c08575"
+    },
+    {
+      "id": "pap_br4h4l9lw2zj",
+      "title": "identifying the operating pressure of pouch-type solid-state batteries",
+      "published_at": "2026-07-01",
+      "doi": "10.1109/icecet65726.2026.11633071"
+    },
+    {
+      "id": "pap_ok4ga0jpxsvo",
+      "title": "pressure-regulated mechanochemistry at lithium metal-sulfide electrolyte interfaces",
+      "published_at": "2026-09-01",
+      "doi": "10.48550/arxiv.2609.01088"
+    },
+    {
+      "id": "pap_sc9wbcqppt4h",
+      "title": "physical and interfacial design strategies for high-performance thin lithium metal anodes in sulfide-based all-solid-state batteries",
+      "published_at": "2026-01-01",
+      "doi": "10.3929/ethz-c-000800428"
+    },
+    {
+      "id": "pap_jke0i21e3aym",
+      "title": "a mechano-integrated gradient electrolyte for long-cycling solid-state lithium metal batteries",
+      "published_at": "2026-06-24",
+      "doi": "10.1038/s41467-026-74573-0"
+    },
+    {
+      "id": "pap_tfsozn5o97qg",
+      "title": "solid electrolytes for practical all-solid-state lithium batteries: integrating ion transport, interfacial mechanics, and scalable manufacturing",
+      "published_at": "2026-09-18",
+      "doi": "10.3389/fchem.2026.1964251"
+    },
+    {
+      "id": "pap_yedxtq5t6q50",
+      "title": "conformal hetero-electrolyte interface between soft oxyhalides and garnet enables low-pressure lithium-reservoir-free solid-state batteries",
+      "published_at": "2026-01-01",
+      "doi": "10.1039/d5ee07777j"
+    },
+    {
+      "id": "pap_avourjhibw6m",
+      "title": "mechanistic insights into electro-chemo-mechanical degradation in sulfide-based all-solid-state batteries through multimodal operando characterization",
+      "published_at": "2026-01-01",
+      "doi": "10.3929/ethz-c-000800816"
+    },
+    {
+      "id": "pap_6mbmvfbm34xn",
+      "title": "(invited)\n challenges and innovation for all-solid-state batteries",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-01412058mtgabs"
+    },
+    {
+      "id": "pap_yy1kwrn08thf",
+      "title": "exploring stacking pressure-induced mechanical failure of a ni-rich cathode in sulfide solid-state batteries.",
+      "published_at": "2026-01-12",
+      "doi": "10.1039/d5sc09321j"
+    },
+    {
+      "id": "pap_skk40yrbbfcs",
+      "title": "structure-programmable solid electrolytes for stack-pressure-free all-solid-state micro-batteries",
+      "published_at": "2026-06-04",
+      "doi": "10.1093/nsr/nwag345"
+    },
+    {
+      "id": "pap_kxe478pqap66",
+      "title": "dual‐solvent supramolecular assembly enables ampere‐hour halide all‐solid‐state pouch cell",
+      "published_at": "2026-07-23",
+      "doi": "10.1002/adma.74206"
+    },
+    {
+      "id": "pap_1gerb9dd69gd",
+      "title": "robust interface enabled by bicontinuous‐structured electrolyte elastomers for solid‐state battery applications",
+      "published_at": "2026-01-16",
+      "doi": "10.1002/ange.202525489"
+    },
+    {
+      "id": "pap_pbtyw29uizuy",
+      "title": "three‐layer‐structured garnet‐dominant composite solid electrolyte for solid‐state batteries",
+      "published_at": "2026-03-20",
+      "doi": "10.1002/cey2.70176"
+    },
+    {
+      "id": "pap_gug0w6ic4s2x",
+      "title": "a synergistically interlocked ultrathin yet robust composite electrolyte for solid‐state lithium metal batteries",
+      "published_at": "2026-01-08",
+      "doi": "10.1002/adfm.73857"
+    },
+    {
+      "id": "pap_qeix3p0coe4p",
+      "title": "suppressing sei growth for al foil anode under a low stack pressure with solid polymer electrolytes",
+      "published_at": "2026-03-23",
+      "doi": "10.1021/acsami.5c25560"
+    },
+    {
+      "id": "pap_th7ksmozjphp",
+      "title": "ultrahigh te-content low-pressure all-solid-state li–te batteries",
+      "published_at": "2026-05-19",
+      "doi": "10.1021/jacs.5c23309"
+    },
+    {
+      "id": "pap_t0vn4a4x5q4a",
+      "title": "elucidating the influence of stack pressure on anode and cathode impedance of all‐solid‐state batteries via three‐electrode measurements",
+      "published_at": "2026-05-01",
+      "doi": "10.1002/batt.70315"
+    },
+    {
+      "id": "pap_n78oefwzpb12",
+      "title": "correlative operando x-ray imaging and diffraction revealing mechanical failure pathways in lithium metal sulfide-based all-solid-state batteries",
+      "published_at": "2026-06-22",
+      "doi": "10.26434/chemrxiv.15004995/v1"
+    },
+    {
+      "id": "pap_aq4a8ci88t4e",
+      "title": "unraveling stepwise pressure effects on interfacial structure and electrochemical dynamics in sulfide-based all-solid-state lithium batteries",
+      "published_at": "2026-06-10",
+      "doi": "10.1016/j.jcis.2026.140917"
+    },
+    {
+      "id": "pap_0aysty4jn92a",
+      "title": "strain-coordination strategy enabling long-cycling all-solid-state lithium-sulfur batteries",
+      "published_at": "2026-06-22",
+      "doi": "10.1038/s41467-026-74625-5"
+    },
+    {
+      "id": "pap_iscj5gymq4ga",
+      "title": "pressure-related challenges and strategic approaches in lithium metal sulfide all-solid-state batteries.",
+      "published_at": "2026-07-03",
+      "doi": "10.1002/chem.71292"
+    },
+    {
+      "id": "pap_5s4n5arcyue6",
+      "title": "electrolyte-dependent pressure sensitivity governs lithium deposition stability in lithium metal batteries",
+      "published_at": "2026-07-13",
+      "doi": "10.1021/acs.nanolett.6c01601"
+    },
+    {
+      "id": "pap_st1nf3racwn0",
+      "title": "room-temperature nmc811/silicon solid-state battery enabled by hydroborate electrolyte",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-014555mtgabs"
+    },
+    {
+      "id": "pap_0gv6n8zsmnlw",
+      "title": "advanced manufacturing routes for electrodes and cells in all-solid-state batteries: from powder to power.",
+      "published_at": "2026-08-03",
+      "doi": "10.1002/smtd.70922"
+    },
+    {
+      "id": "pap_d37xwmfegn3t",
+      "title": "how coupling of stack pressure and interface contact governs sei failure in li-metal solid-state batteries",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-013416mtgabs"
+    },
+    {
+      "id": "pap_jzmvhvtf4nfn",
+      "title": "developing low-temperature all-solid-state batteries for aerospace applications",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-013299mtgabs"
+    },
+    {
+      "id": "pap_sc6n8l2il356",
+      "title": "stacking pressure‐driven interfacial dynamics in anode‐free solid‐state lithium batteries",
+      "published_at": "2026-08-05",
+      "doi": "10.1002/advs.76888"
+    },
+    {
+      "id": "pap_09z09q7npbcz",
+      "title": "reinforced quaternized poly(crown ether)-based solid polymer electrolyte for highly durable lithium–metal batteries",
+      "published_at": "2026-04-07",
+      "doi": "10.1021/acsami.6c00609"
+    },
+    {
+      "id": "pap_zwj1bvl1gi47",
+      "title": "lithium penetration in solid-state batteries: a literature-based reassessment of a commonly mechanical failure narrative",
+      "published_at": "2026-04-08",
+      "doi": "10.5281/zenodo.19456954"
+    },
+    {
+      "id": "pap_0vz4ik8r0c19",
+      "title": "a viscoelastic oxyhalide catholyte for 4.5 v all-solid-state batteries under low stack pressures",
+      "published_at": "2026-05-25",
+      "doi": "10.1063/5.0338242"
+    },
+    {
+      "id": "pap_wh67b3bzt3p5",
+      "title": "a high‐performance, low‐cost and recyclable solid electrolyte for practical all‐solid‐state lithium‐based batteries",
+      "published_at": "2026-05-15",
+      "doi": "10.1002/ange.2595440"
+    },
+    {
+      "id": "pap_2qjrj3gsesp6",
+      "title": "addressing solid‐state battery mechanics: the critical step toward commercial viability",
+      "published_at": "2026-05-13",
+      "doi": "10.1002/adfm.75789"
+    },
+    {
+      "id": "pap_5huveig9oljh",
+      "title": "a high‐performance, low‐cost and recyclable solid electrolyte for practical all‐solid‐state lithium‐based batteries",
+      "published_at": "2026-05-15",
+      "doi": "10.1002/anie.2595440"
+    },
+    {
+      "id": "pap_80f5ppw6uhj9",
+      "title": "the scale-up gap in solid-state batteries: from coin-cell metrics to grid-scale deployment",
+      "published_at": "2026-06-24",
+      "doi": "10.3389/fenrg.2026.1798886"
+    },
+    {
+      "id": "pap_hfjuvvuakg3k",
+      "title": "interfaces in all-solid-state li metal batteries: from fundamental research to practical applications",
+      "published_at": "2026-06-29",
+      "doi": "10.1021/acs.chemrev.5c00679"
+    },
+    {
+      "id": "pap_lg9babiu57ut",
+      "title": "mechanistic and electrochemical analysis of silicon–carbon composites as high‐capacity anode material for lithium‐ion solid‐state batteries",
+      "published_at": "2026-07-01",
+      "doi": "10.1002/batt.70409"
+    },
+    {
+      "id": "pap_26lj1y8ckgpk",
+      "title": "bridging large‐scale manufacturability and nanoscale interfacial chemistry in lithium metal solid‐state batteries",
+      "published_at": "2026-07-20",
+      "doi": "10.1002/adma.74194"
+    },
+    {
+      "id": "pap_31dr3vqb4ryo",
+      "title": "recent advances in ultrathin solid electrolytes for energy-dense all-solid-state lithium metal batteries",
+      "published_at": "2026-07-26",
+      "doi": "10.1016/j.cej.2026.179984"
+    },
+    {
+      "id": "pap_1k0lydwosufs",
+      "title": "(\n invited\n ) materials and processes for (semi) solid lithium sulfur batteries",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-013269mtgabs"
+    },
+    {
+      "id": "pap_0inowr490myj",
+      "title": "stress relief principles milestoning the industrial application of lithium metal battery systems",
+      "published_at": "2026-08-06",
+      "doi": "10.1038/s41467-026-76058-6"
+    },
+    {
+      "id": "pap_wwt6yx3qzy0q",
+      "title": "over 500 wh kg <sup>–1</sup> solid-state lithium metal batteries with long cycling stability using <i>in situ</i> polymerized electrolyte",
+      "published_at": "2026-01-07",
+      "doi": "10.1021/jacs.5c17294"
+    },
+    {
+      "id": "pap_pa3bxetu6muu",
+      "title": "mechano-electrochemical synergy in cellulose@mof scaffold-based asymmetric electrolyte for stable solid-state lithium metal batteries",
+      "published_at": "2026-01-15",
+      "doi": "10.1007/s40820-025-02039-x"
+    },
+    {
+      "id": "pap_ychh9p3ucbwz",
+      "title": "a smart non‐sacrificial interphase for improved lithium reversibility in anode‐free solid‐state lithium metal batteries",
+      "published_at": "2026-03-13",
+      "doi": "10.1002/ange.8031463"
+    },
+    {
+      "id": "pap_qo7ky0dwh0r4",
+      "title": "solid polymer electrolyte with 4.8 v stability for high-voltage lithium metal batteries with a 523 wh kg –1 prototype demonstration",
+      "published_at": "2026-03-17",
+      "doi": "10.1021/acsaem.6c00503"
+    },
+    {
+      "id": "pap_3jyql23966ib",
+      "title": "integrating gel electrolyte/anode with mixed ionic-electronic network for stable quasi-solid-state lithium metal batteries",
+      "published_at": "2026-03-26",
+      "doi": "10.1021/jacs.6c01313"
+    },
+    {
+      "id": "pap_kdad6yfavb78",
+      "title": "stack-pressure-dependent interfacial capacitance governs electrochemical contact in all-solid-state batteries",
+      "published_at": null,
+      "doi": "10.1039/d6ta02053d"
+    },
+    {
+      "id": "pap_3k7eg9i28vz4",
+      "title": "interface stabilization via in situ lithiated sn interlayer in all‐solid‐state li‐metal batteries: toward pellet‐type cell to pouch‐type cell (adv. energy mater. 13/2026)",
+      "published_at": "2026-04-01",
+      "doi": "10.1002/aenm.70762"
+    },
+    {
+      "id": "pap_9092xbp0z3yd",
+      "title": "practical, long-life and lean lithium metal batteries: the critical role of li inventory",
+      "published_at": "2026-05-04",
+      "doi": "10.26434/chemrxiv.15002702/v1"
+    },
+    {
+      "id": "pap_2ajp2b5vsbtf",
+      "title": "contouring mitigates voiding at the lithium/ceramic electrolyte interface on discharging solid-state batteries",
+      "published_at": "2026-06-04",
+      "doi": "10.26434/chemrxiv.15004316/v1"
+    },
+    {
+      "id": "pap_obhbzx2j467e",
+      "title": "pressure heterogeneity and material utilization in thin-film solid-state cathodes",
+      "published_at": "2026-06-08",
+      "doi": "10.1021/acsenergylett.6c01154"
+    },
+    {
+      "id": "pap_af9ip7tdqn8d",
+      "title": "the interplay between stack pressure, mechanical expansion and degradation pathways in lithium-ion batteries",
+      "published_at": "2026-06-29",
+      "doi": "10.1038/s41560-026-02087-6"
+    },
+    {
+      "id": "pap_ee4h6ezxkuhv",
+      "title": "bifunctional electrospun polymer–inorganic interlayer for stable and high‐energy‐density anode‐free lithium metal batteries",
+      "published_at": "2026-07-20",
+      "doi": "10.1002/adfm.77255"
+    },
+    {
+      "id": "pap_tm5g852ik62m",
+      "title": "time- and geometry-driven void dynamics at the lithium-solid electrolyte interface revealed by phase-field modeling",
+      "published_at": "2026-08-11",
+      "doi": "10.1021/acsami.6c06437"
+    },
+    {
+      "id": "pap_d64z694jfiwm",
+      "title": "catholyte‐free composite cathodes break the energy density barrier of all‐solid‐state lithium batteries",
+      "published_at": "2026-08-14",
+      "doi": "10.1002/cey2.70331"
+    },
+    {
+      "id": "pap_aemwdwg1eahx",
+      "title": "eliminating interfacial stress concentration enables high‐energy and high‐safety gel polymer lithium metal pouch cells",
+      "published_at": "2026-08-25",
+      "doi": "10.1002/anie.5503056"
+    },
+    {
+      "id": "pap_qg7zfwz9oewr",
+      "title": "robust interface enabled by bicontinuous-structured electrolyte elastomers for solid-state battery applications.",
+      "published_at": "2026-01-16",
+      "doi": "10.1002/anie.202525489"
+    },
+    {
+      "id": "pap_c8z17ir7w0fb",
+      "title": "high-rate performance solid-state lithium batteries achieved by infiltrating a single-layer llzo scaffold",
+      "published_at": "2026-01-01",
+      "doi": "10.25673/122223"
+    }
+  ]
+}

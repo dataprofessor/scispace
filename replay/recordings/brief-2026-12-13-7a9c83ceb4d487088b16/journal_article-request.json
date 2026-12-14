@@ -1,0 +1,11 @@
+{
+  "query": "Solid-state lithium-metal batteries",
+  "filters": {
+    "publication_type": "journal_article",
+    "year": {
+      "gte": 2026,
+      "lte": 2026
+    }
+  },
+  "page_size": 100
+}

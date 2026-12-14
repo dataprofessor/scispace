@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "saved": "2026-12-13T19:31:17.805810+00:00",
+  "searches": 1,
+  "event_count": 2146,
+  "event_gaps": 0,
+  "terminal_event": true,
+  "checksums": {
+    "answer.md": "b891f1fa150aba8fc8baede9b6301cd7fbb56a2d6692596289a52a3add811914",
+    "artifacts/01-solid_state_li_metal_evidence.csv": "8435a8645fc5468e9d056442d3d76c816aa14da24ad8259d7281026871019def",
+    "artifacts/02-monday_rd_brief_solid_state_li_metal.md": "7585dd617feb8c6ac8a7216a98e2108000fbe90ad4359fc30e1d184d5f3c7eca",
+    "create-request.json": "dddd2f4cbb609c82ad0cada7ee6852704717cffd75472dd2c317201c40d14d0e",
+    "create.json": "5d5f97b2f0e211e57c1c6c663490447feb42b5ecd2ae4728f1b90f8ad7d656e1",
+    "events.jsonl": "c435ec581010652032212683877f14d49641571a629571cbae5e13858f2489aa",
+    "journal_article-meta.json": "059c1973978bc09ea55500864c570244df947ee3e08c7499b1f21dc3fbcaf7d4",
+    "journal_article-request.json": "aaf5de74e80ddf02b4027eb7fe87254e9f9459bee099c81e3261fb18856ceea2",
+    "journal_article.json": "52d3bb418c6db7d00756d2a09793e10f605c6ecf805be23d8abb8f908afb1b4a",
+    "settings.json": "4d09ab5669593d455fe40ae0a6f4dfb5895d251bffb7629a2d4205312d1ae1d3",
+    "sources.json": "1f626d9801ce968f2274a0ae6c2266c70175dc3f980e8b831e0e6900b7306050",
+    "task.json": "4275974e9a30f4b14627166c3473a47bcd34d322b4fc097d9dfe756dbd030831"
+  }
+}

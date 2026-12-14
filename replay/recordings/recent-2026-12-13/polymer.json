@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": "pap_fcule2wn3ku4",
+      "title": "a catalytically polymerized solid electrolyte enables 450 wh kg−1 lithium–metal batteries with thermal–mechanical abuse tolerance",
+      "published_at": "2026-08-08",
+      "doi": "10.1038/s41467-026-76381-y"
+    },
+    {
+      "id": "pap_qo7ky0dwh0r4",
+      "title": "solid polymer electrolyte with 4.8 v stability for high-voltage lithium metal batteries with a 523 wh kg –1 prototype demonstration",
+      "published_at": "2026-03-17",
+      "doi": "10.1021/acsaem.6c00503"
+    },
+    {
+      "id": "pap_wwt6yx3qzy0q",
+      "title": "over 500 wh kg <sup>–1</sup> solid-state lithium metal batteries with long cycling stability using <i>in situ</i> polymerized electrolyte",
+      "published_at": "2026-01-07",
+      "doi": "10.1021/jacs.5c17294"
+    },
+    {
+      "id": "pap_eelgtwp14obv",
+      "title": "nanofiber-reinforced composite polymer electrolyte enables continuous lithium-ion transport and anion-rich solvation structure for 670 wh kg–1 lithium batteries",
+      "published_at": "2026-08-21",
+      "doi": "10.1021/jacs.6c09551"
+    },
+    {
+      "id": "pap_h36pbyr881sr",
+      "title": "dipole–dipole interaction facilitates anion-rich solvation structures in polymer electrolytes for solid-state lithium metal batteries",
+      "published_at": "2026-09-18",
+      "doi": "10.1126/sciadv.aej0175"
+    },
+    {
+      "id": "pap_y5fxdgyy69g0",
+      "title": "li+ shuttle bus enables safe fast ion transport in solid polymer electrolytes",
+      "published_at": "2026-09-24",
+      "doi": "10.1038/s41467-026-78041-7"
+    },
+    {
+      "id": "pap_p2f5dagyg310",
+      "title": "solid-state lithium batteries with in situ polymerized electrolytes: interphase chemistry, solvation structure, and practical cell design",
+      "published_at": "2026-09-01",
+      "doi": "10.1021/acs.accounts.6c00431"
+    },
+    {
+      "id": "pap_5pwzb1ggojmk",
+      "title": "two‐dimensional template induced ultradense solid polymer electrolytes for high‐performance solid‐state lithium batteries",
+      "published_at": "2026-04-14",
+      "doi": "10.1002/aenm.70943"
+    },
+    {
+      "id": "pap_658rkvmycirk",
+      "title": "customized polymer electrolytes for high-energy-density lithium batteries",
+      "published_at": "2026-04-27",
+      "doi": "10.20517/energymater.2025.230"
+    },
+    {
+      "id": "pap_12nfzi2akx7g",
+      "title": "decoupling li + transport via in situ semi‐interpenetrating polymer electrolytes for high‐performance and practical lithium metal pouch cells",
+      "published_at": "2026-07-22",
+      "doi": "10.1002/smtd.70884"
+    },
+    {
+      "id": "pap_04mwg9oon0m5",
+      "title": "interpenetrating interface engineering via competitive coordination in ultrathin asymmetric solid‐state electrolytes for high‐energy lithium metal batteries",
+      "published_at": "2026-09-08",
+      "doi": "10.1002/adfm.78110"
+    },
+    {
+      "id": "pap_6l3m8jf8wr08",
+      "title": "regulating li solid-state coordination to enhance hopping kinetics within polymer electrolyte of li metal batteries",
+      "published_at": "2026-06-08",
+      "doi": "10.1021/jacs.6c02652"
+    },
+    {
+      "id": "pap_y2dxy275cjwp",
+      "title": "polymer-modulated solvation chemistry via compatibilizing-solvent plasticization for stable high-energy lithium metal batteries",
+      "published_at": "2026-05-19",
+      "doi": "10.1021/jacs.6c02800"
+    },
+    {
+      "id": "pap_4wvy8s73bic4",
+      "title": "polymer electrolyte solid-state lithium batteries beyond 500 wh kg−1: challenges and advances",
+      "published_at": "2026-09-07",
+      "doi": "10.1038/s44431-026-00038-5"
+    },
+    {
+      "id": "pap_aemwdwg1eahx",
+      "title": "eliminating interfacial stress concentration enables high‐energy and high‐safety gel polymer lithium metal pouch cells",
+      "published_at": "2026-08-25",
+      "doi": "10.1002/anie.5503056"
+    },
+    {
+      "id": "pap_ymkr42gjt9f6",
+      "title": "eliminating interfacial stress concentration enables high‐energy and high‐safety gel polymer lithium metal pouch cells",
+      "published_at": "2026-08-25",
+      "doi": "10.1002/ange.5503056"
+    },
+    {
+      "id": "pap_7810p3cj3qee",
+      "title": "competitive coordination and confinement in rigid‐flexible networks for high‐rate and ultra‐stable quasi‐solid‐state batteries",
+      "published_at": "2026-05-14",
+      "doi": "10.1002/aenm.71072"
+    },
+    {
+      "id": "pap_3bg3n1m8sbk4",
+      "title": "semiphase separated polymer electrolyte with continuous li + transport and high mechanical robustness for lithium metal batteries",
+      "published_at": "2026-03-12",
+      "doi": "10.1021/acsnano.5c19513"
+    },
+    {
+      "id": "pap_7296a2htnopt",
+      "title": "non‐fluorinated polymers with dual weak‐solvation sites for high‐voltage lithium metal batteries",
+      "published_at": "2026-06-01",
+      "doi": "10.1002/adfm.76006"
+    },
+    {
+      "id": "pap_9r5i2s8cfrng",
+      "title": "a cyclosiloxane‐copolymerized polyether electrolyte for high‐voltage solid‐state lithium metal batteries",
+      "published_at": "2026-07-23",
+      "doi": "10.1002/adfm.77136"
+    },
+    {
+      "id": "pap_09z09q7npbcz",
+      "title": "reinforced quaternized poly(crown ether)-based solid polymer electrolyte for highly durable lithium–metal batteries",
+      "published_at": "2026-04-07",
+      "doi": "10.1021/acsami.6c00609"
+    },
+    {
+      "id": "pap_bpr5fdrpu3b2",
+      "title": "polymer-based strategies for high-energy-density lithium batteries",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-0111887mtgabs"
+    },
+    {
+      "id": "pap_zvixuhux6je3",
+      "title": "mechanically, thermally, and interfacially robust solid polymer electrolytes enabled by an organic–inorganic interwoven architecture",
+      "published_at": "2026-08-12",
+      "doi": "10.1002/adma.74586"
+    },
+    {
+      "id": "pap_1gcz9ral7oak",
+      "title": "polymerization‐initiator engineering enables high‐voltage‐stable gel polymer electrolytes for lithium metal batteries",
+      "published_at": "2026-07-16",
+      "doi": "10.1002/smll.74665"
+    },
+    {
+      "id": "pap_adf2wh91p9m9",
+      "title": "eutectic‐based polymer electrolyte with high ionic conductivity by regulating solvation for solid‐state lithium metal batteries",
+      "published_at": "2026-05-08",
+      "doi": "10.1002/ange.7290677"
+    },
+    {
+      "id": "pap_tilncvj898i6",
+      "title": "eutectic‐based polymer electrolyte with high ionic conductivity by regulating solvation for solid‐state lithium metal batteries",
+      "published_at": "2026-05-08",
+      "doi": "10.1002/anie.7290677"
+    },
+    {
+      "id": "pap_jke0i21e3aym",
+      "title": "a mechano-integrated gradient electrolyte for long-cycling solid-state lithium metal batteries",
+      "published_at": "2026-06-24",
+      "doi": "10.1038/s41467-026-74573-0"
+    },
+    {
+      "id": "pap_r8tpnok4dyak",
+      "title": "relieving rather than blocking: a slide‐crosslinked polymer electrolyte for dendrite‐free lithium metal batteries",
+      "published_at": "2026-03-18",
+      "doi": "10.1002/smll.73124"
+    },
+    {
+      "id": "pap_eezx80a3sj9u",
+      "title": "bifunctional ligand-bridged electrolyte enables high-capacity and high-energy 600 wh kg−1 lithium-metal battery pouch cells",
+      "published_at": "2026-04-13",
+      "doi": "10.1038/s41467-026-71850-w"
+    },
+    {
+      "id": "pap_0uyp1prlam67",
+      "title": "solvation-competing nitrile polymer gel electrolyte for high-voltage quasi solid state lithium metal batteries",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-013347mtgabs"
+    },
+    {
+      "id": "pap_nosg87hm6h1z",
+      "title": "a dense fluorinated composite polymer electrolyte featuring fluoride‐rich interface for long‐life lithium batteries",
+      "published_at": "2026-04-09",
+      "doi": "10.1002/aenm.70930"
+    },
+    {
+      "id": "pap_g5xw411dzsjb",
+      "title": "room-temperature free-radical polymerized electrolyte design towards 650 wh kg−1 solid-state lithium batteries",
+      "published_at": "2026-07-20",
+      "doi": "10.1016/j.esci.2026.100626"
+    },
+    {
+      "id": "pap_ffpwux4bw1zb",
+      "title": "reinforced poly(ionic liquid)-in-salt electrolytes for highly stable solid-state lithium metal batteries",
+      "published_at": "2026-09-08",
+      "doi": "10.1007/s42765-026-00775-2"
+    },
+    {
+      "id": "pap_wzapb9m6gp2g",
+      "title": "bridging polymer electrolyte design and electrode architecture for stable operation of polymer‐based solid‐state lithium metal batteries",
+      "published_at": "2026-02-03",
+      "doi": "10.1002/adfm.202528739"
+    },
+    {
+      "id": "pap_dbw3t2af9s19",
+      "title": "chemo-mechanical failure and reinforcement of solid electrolyte films for practical all-solid-state li metal pouch cells.",
+      "published_at": "2026-02-18",
+      "doi": "10.1002/adma.202518655"
+    },
+    {
+      "id": "pap_s87izk87driz",
+      "title": "polymer electrolytes for solid-state lithium batteries: a review of ionic conductivity, mechanical robustness, and interfacial stability towards practical applications",
+      "published_at": "2026-07-21",
+      "doi": "10.1016/j.ces.2026.124733"
+    },
+    {
+      "id": "pap_ytvwvl26uv13",
+      "title": "mitigating concentration polarization via ion‐sieving interlayer towards long‐life 510 wh kg <sup>−1</sup> lithium metal pouch cells",
+      "published_at": "2026-01-16",
+      "doi": "10.1002/ange.202524476"
+    },
+    {
+      "id": "pap_xlk06jqy6umo",
+      "title": "zwitterionic polymer electrolytes with dipole-rotation-assisted ion conduction for solid lithium metal batteries.",
+      "published_at": "2026-07-04",
+      "doi": "10.1002/adma.73925"
+    },
+    {
+      "id": "pap_d3sh7wcabk1m",
+      "title": "ultrathin polymer‐based composite electrolyte compatible with 4.7 v cathode for high‐voltage li‐metal batteries",
+      "published_at": "2026-07-01",
+      "doi": "10.1002/adfm.76948"
+    },
+    {
+      "id": "pap_wf56sgurlsqr",
+      "title": "solvent‐anchored electrolyte enables stable operation of 600 wh kg −1 lithium metal pouch cells under high‐voltage",
+      "published_at": "2026-07-22",
+      "doi": "10.1002/adma.74266"
+    },
+    {
+      "id": "pap_ryu2wiy8c1qt",
+      "title": "a 5 µm-thick electrolyte with a high-entropy interphase for practical solid-state lithium metal batteries",
+      "published_at": "2026-08-18",
+      "doi": "10.1093/nsr/nwag511"
+    },
+    {
+      "id": "pap_psj1bgwg1ta7",
+      "title": "composite polymer electrolytes with hierarchical confinement of anions and solvents for stable solid‐state li metal batteries",
+      "published_at": "2026-09-07",
+      "doi": "10.1002/aenm.71556"
+    },
+    {
+      "id": "pap_nm5d3n56s132",
+      "title": "cost-effective interfacial high-concentration electrolyte for stable lithium metal batteries",
+      "published_at": "2026-02-26",
+      "doi": "10.1038/s41467-025-65697-w"
+    },
+    {
+      "id": "pap_fchxts3ojeim",
+      "title": "constructing durable high‐voltage pvdf‐based solid‐state lithium metal batteries via an all‐in‐one design",
+      "published_at": "2026-05-13",
+      "doi": "10.1002/ange.4082977"
+    },
+    {
+      "id": "pap_b1mxv683l14s",
+      "title": "cyano‐driven solvation structure reconstruction and interfacial passivation for 4.5 v solid‐state lithium metal batteries",
+      "published_at": "2026-09-08",
+      "doi": "10.1002/anie.3609669"
+    },
+    {
+      "id": "pap_elmr2y4a1lhr",
+      "title": "zwitterion-modulated quasi-solid-state polymer electrolyte with janus interface toward low-temperature lithium metal batteries",
+      "published_at": "2026-05-15",
+      "doi": "10.1021/jacs.6c01248"
+    },
+    {
+      "id": "pap_5p6pwr5tpq0h",
+      "title": "fluorine‐cyano‐containing gel polymer electrolyte toward high‐energy‐density lithium metal batteries",
+      "published_at": "2026-06-01",
+      "doi": "10.1002/batt.70370"
+    },
+    {
+      "id": "pap_70peygvy7k1a",
+      "title": "integrated multicomponent design strategies to enhance the electrochemical performance of solid-state lithium metal batteries on interfacial stability of composite polymer electrolytes",
+      "published_at": "2026-08-21",
+      "doi": "10.1016/j.est.2026.124336"
+    },
+    {
+      "id": "pap_gu5lxn3ouq9n",
+      "title": "fabrication of high-stability pvdf solid-state electrolytes via molecular weight tailoring and zinc complex modification",
+      "published_at": "2026-04-25",
+      "doi": "10.1021/acsapm.6c00509"
+    },
+    {
+      "id": "pap_8q85yrqfcfsf",
+      "title": "enabling durable, subzero li/na‐metal batteries with scalable, in situ ultrathin polymerized electrolytes",
+      "published_at": "2026-07-27",
+      "doi": "10.1002/aenm.71342"
+    },
+    {
+      "id": "pap_ty73q5isaqlh",
+      "title": "a stress dispersive quasi‐solid polymer electrolyte enables ah‐level impact tolerant lithium‐metal batteries",
+      "published_at": "2026-09-10",
+      "doi": "10.1002/smll.75688"
+    },
+    {
+      "id": "pap_awl4k3ax2snp",
+      "title": "electrolyte-centric strategies for high-energy-density lithium metal batteries",
+      "published_at": "2026-01-01",
+      "doi": "10.1039/d6eb00030d"
+    },
+    {
+      "id": "pap_uwob4xcxx1wh",
+      "title": "competitive coordination reveals organofluoride-stabilized sei in all-solid-state lithium metal batteries with polymer electrolyte",
+      "published_at": "2026-07-06",
+      "doi": "10.26434/chemrxiv.15005698/v1"
+    },
+    {
+      "id": "pap_zijml8h8lw12",
+      "title": "bottlebrush architecture suppresses crystallization to enable soft, stretchable solid-state polymer electrolyte for lithium-metal batteries",
+      "published_at": "2026-09-15",
+      "doi": "10.1021/acs.macromol.6c01264"
+    },
+    {
+      "id": "pap_xri7uujf1nd0",
+      "title": "toward 400 wh/kg sulfide-based all-solid-state lithium metal batteries: from interfacial failure mechanisms to pouch cell integration.",
+      "published_at": "2026-07-03",
+      "doi": "10.1021/acsami.6c08575"
+    },
+    {
+      "id": "pap_ltfyan9orhx4",
+      "title": "quantifying the correlation between capacity utilization and electrolyte dosage for ultrahigh‐energy‐density 769 wh kg −1 rechargeable lithium metal batteries",
+      "published_at": "2026-08-14",
+      "doi": "10.1002/adma.74644"
+    },
+    {
+      "id": "pap_k5g37a5gmt1k",
+      "title": "in situ polymerized composite electrolytes with multifunctional additives for stable and flame-retardant lithium-metal batteries",
+      "published_at": "2026-01-26",
+      "doi": "10.1149/1945-7111/ae3d87"
+    },
+    {
+      "id": "pap_dm5d2nshstpd",
+      "title": "a paradigm shift in anode-free lithium metal battery: pressure-activated solid-state interfaces for high-rate desolvated cation diffusion.",
+      "published_at": "2026-02-11",
+      "doi": "10.1002/adma.202518037"
+    },
+    {
+      "id": "pap_ibvlld59xsun",
+      "title": "a persistent-range hydrogen-bonded gel polymer electrolyte enabling wide-temperature and recyclable lithium metal batteries",
+      "published_at": "2026-03-11",
+      "doi": "10.1126/sciadv.adz1014"
+    },
+    {
+      "id": "pap_0nn4b07455pv",
+      "title": "challenges, strategies and prospects in interfaces between li metal anode and polyether-based solid-state electrolytes",
+      "published_at": "2026-04-14",
+      "doi": "10.20517/energyz.2026.01"
+    },
+    {
+      "id": "pap_2c73mg4pofpy",
+      "title": "anode‐free lithium batteries enabled by solid polymer electrolytes",
+      "published_at": "2026-04-11",
+      "doi": "10.1002/smll.202513683"
+    },
+    {
+      "id": "pap_9dzqwz91c137",
+      "title": "in situ polymerized latp/pan-reinforced solid-state electrolyte for stable lithium-metal batteries",
+      "published_at": "2026-04-16",
+      "doi": "10.1117/12.3111121"
+    },
+    {
+      "id": "pap_b50myoeq10k5",
+      "title": "compatible dynamically wetting electrolyte–electrode interface design for solid‐state lithium–sulfur batteries",
+      "published_at": "2026-05-11",
+      "doi": "10.1002/anie.1261984"
+    },
+    {
+      "id": "pap_bgqv84x9z1x5",
+      "title": "constructing durable high‐voltage pvdf‐based solid‐state lithium metal batteries via an all‐in‐one design",
+      "published_at": "2026-05-13",
+      "doi": "10.1002/anie.4082977"
+    },
+    {
+      "id": "pap_7s8ahnxny4bi",
+      "title": "brush‐on‐brush topological solid polymer electrolyte enables stable lithium metal battery cycling at 110°c",
+      "published_at": "2026-05-18",
+      "doi": "10.1002/anie.9037924"
+    },
+    {
+      "id": "pap_9t2ki1ms00qq",
+      "title": "balancing ion transport and high-voltage stability in solvent-free uv-crosslinked peo/pec solid polymer electrolytes with succinonitrile",
+      "published_at": "2026-06-27",
+      "doi": "10.1016/j.jpowsour.2026.240803"
+    },
+    {
+      "id": "pap_j50tr29knmqf",
+      "title": "a self-healing solid polymer electrolyte enabled by synergistic dynamic bonds for high-performance lithium metal batteries",
+      "published_at": "2026-07-18",
+      "doi": "10.3724/jmolsci.2026030002"
+    },
+    {
+      "id": "pap_s6f1hv7540ro",
+      "title": "dual‐functional fluorinated additive in gel polymer electrolyte for high‐energy‐density anode‐free lithium batteries with enhanced thermal stability",
+      "published_at": "2026-07-14",
+      "doi": "10.1002/adma.74069"
+    },
+    {
+      "id": "pap_28cjfg7uomz1",
+      "title": "asymmetric ultrathin salt-rich composite polymer electrolyte formed by spin coating for high-performance lithium metal batteries",
+      "published_at": "2026-07-09",
+      "doi": "10.1021/acsami.6c08312"
+    },
+    {
+      "id": "pap_xlfqa2bbs6dw",
+      "title": "dynamic li + releasing‐pulling design of weakly coordinated gel polymer electrolytes realizing practical wide‐temperature lithium metal batteries",
+      "published_at": "2026-08-04",
+      "doi": "10.1002/aenm.71386"
+    },
+    {
+      "id": "pap_294goybnkel4",
+      "title": "synergistic study of crosslinking and filler effect in composite solid polymer electrolytes for high‐performance lithium metal batteries",
+      "published_at": "2026-02-22",
+      "doi": "10.1002/cssc.202502054"
+    },
+    {
+      "id": "pap_4x1usd02aemt",
+      "title": "hydrogen-bond and solvation-shell dual modulation enables safe gel polymer electrolyte for lithium metal batteries",
+      "published_at": "2026-02-11",
+      "doi": "10.1021/acs.nanolett.5c06140"
+    },
+    {
+      "id": "pap_pbtyw29uizuy",
+      "title": "three‐layer‐structured garnet‐dominant composite solid electrolyte for solid‐state batteries",
+      "published_at": "2026-03-20",
+      "doi": "10.1002/cey2.70176"
+    },
+    {
+      "id": "pap_v0x5lzb1keif",
+      "title": "all solid lithium metal‐polymer battery end‐of‐life: an investigation of symmetric, battery, and bilayer cells",
+      "published_at": "2026-03-12",
+      "doi": "10.1002/advs.202520395"
+    },
+    {
+      "id": "pap_w1qqvk1s850p",
+      "title": "multihydrogen-bond-bridged composite solid electrolytes enabling continuous li + pathways for stable solid-state lithium batteries",
+      "published_at": "2026-06-24",
+      "doi": "10.1126/sciadv.aed5972"
+    },
+    {
+      "id": "pap_adfn9nr7nll5",
+      "title": "an inorganic layered coordination polymer as high‐performance solid‐state electrolyte for stable lithium metal batteries",
+      "published_at": "2026-06-17",
+      "doi": "10.1002/adma.73754"
+    },
+    {
+      "id": "pap_ixsgge1l6ulc",
+      "title": "thermally stable al2o3-reinforced pvdf-hfp hybrid quasi-solid polymer electrolyte enabling high-energy lithium-ion batteries",
+      "published_at": "2026-07-01",
+      "doi": "10.1016/j.jcis.2026.141064"
+    },
+    {
+      "id": "pap_316jxalelesu",
+      "title": "harnessing preferential coordination of ether in electrolyte to boost oxidation resistance for high‐energy‐density lithium metal batteries",
+      "published_at": "2026-07-23",
+      "doi": "10.1002/aenm.71343"
+    },
+    {
+      "id": "pap_1wixsx188dfu",
+      "title": "polyurethane‐derived quasi‐solid polymer electrolyte for li metal batteries",
+      "published_at": "2026-01-01",
+      "doi": "10.1155/er/2413282"
+    },
+    {
+      "id": "pap_9rip7dy5vin3",
+      "title": "poly(ethylene oxide)-based composite solid-polymer electrolytes towards high-performance all-solid-state lithium metal batteries",
+      "published_at": "2026-07-07",
+      "doi": "10.1149/ma2026-01178mtgabs"
+    },
+    {
+      "id": "pap_hqmiieqyfej5",
+      "title": "safe electrolyte design with isolated solvation nanoclusters for high-energy lithium metal batteries",
+      "published_at": "2026-09-07",
+      "doi": "10.1038/s41467-026-77589-8"
+    },
+    {
+      "id": "pap_2izj5pnvmys3",
+      "title": "advanced solid and quasi-solid electrolyte design for high-performance rechargeable lithium batteries",
+      "published_at": "2026-01-01",
+      "doi": "10.14711/thesis-hdl174812"
+    },
+    {
+      "id": "pap_1t2xqsqt5oef",
+      "title": "fire-safe hierarchical solid polymer electrolytes enabled by dual-functional microcapsules for lithium metal batteries.",
+      "published_at": "2026-10-04",
+      "doi": "10.1002/advs.78034"
+    },
+    {
+      "id": "pap_vics0trju8y1",
+      "title": "gel polymer electrolytes bridging safety and high energy density in advanced lithium batteries",
+      "published_at": "2026-10-01",
+      "doi": "10.1038/s44456-026-00016-2"
+    },
+    {
+      "id": "pap_84zzw2l2rg8d",
+      "title": "mitigating concentration polarization via ion-sieving interlayer towards long-life 510 wh kg-1 lithium metal pouch cells.",
+      "published_at": "2026-01-16",
+      "doi": "10.1002/anie.202524476"
+    },
+    {
+      "id": "pap_3jyql23966ib",
+      "title": "integrating gel electrolyte/anode with mixed ionic-electronic network for stable quasi-solid-state lithium metal batteries",
+      "published_at": "2026-03-26",
+      "doi": "10.1021/jacs.6c01313"
+    },
+    {
+      "id": "pap_utrwae4zkrku",
+      "title": "elastic bridging design of a fluorine‐free electrolyte enables high‐performance lithium batteries",
+      "published_at": "2026-03-30",
+      "doi": "10.1002/adma.72977"
+    },
+    {
+      "id": "pap_3wjagtynf69k",
+      "title": "compatible dynamically wetting electrolyte–electrode interface design for solid‐state lithium–sulfur batteries",
+      "published_at": "2026-05-12",
+      "doi": "10.1002/ange.1261984"
+    },
+    {
+      "id": "pap_n0h0yafcivrq",
+      "title": "multifunctional nanofibers enable dual-network polymer electrolytes for high-performance lithium metal batteries",
+      "published_at": "2026-05-22",
+      "doi": "10.1021/acsmacrolett.6c00138"
+    },
+    {
+      "id": "pap_9z8gklgzwf8w",
+      "title": "robust asymmetric poly(ionic liquid)-based electrolyte with a compatible cathode interface enabling 4.5 v solid-state lithium metal batteries",
+      "published_at": "2026-06-15",
+      "doi": "10.1016/j.jechem.2026.06.014"
+    },
+    {
+      "id": "pap_b30qb33lo045",
+      "title": "tailoring electrolyte phase separation for high-rate solid-state lithium metal batteries",
+      "published_at": "2026-06-08",
+      "doi": "10.1038/s41467-026-74094-w"
+    },
+    {
+      "id": "pap_ye2a4bft6mjt",
+      "title": "surface‐functionalized llzo‐incorporated multilayer composite solid electrolytes for dendrite suppression and efficient ionic conduction in lithium–metal batteries",
+      "published_at": "2026-06-25",
+      "doi": "10.1002/adma.73879"
+    },
+    {
+      "id": "pap_clm9eh79q8mx",
+      "title": "engineering extreme high energy density lithium metal batteries (>500wh kg-1) for electrification of society",
+      "published_at": "2026-07-13",
+      "doi": "10.1016/j.ensm.2026.105391"
+    },
+    {
+      "id": "pap_x4cqmllc5o1f",
+      "title": "dual‐binder‐enabled 18‐µm‐thick high‐conductivity sulfide electrolyte film for high‐energy‐density all‐solid‐state batteries",
+      "published_at": "2026-08-10",
+      "doi": "10.1002/adma.74533"
+    },
+    {
+      "id": "pap_f4ynzckv5agg",
+      "title": "towards high-energy density lithium metal batteries: from hybrid solid electrolytes to in-situ cross-linked gel polymer electrolytes",
+      "published_at": "2026-08-28",
+      "doi": "10.5281/zenodo.22142856"
+    },
+    {
+      "id": "pap_wat6v37bii8m",
+      "title": "solvation‐preserving gelation of localized high‐concentration electrolytes for lithium metal batteries",
+      "published_at": "2026-08-12",
+      "doi": "10.1002/adma.74634"
+    },
+    {
+      "id": "pap_uif68y0b7rvf",
+      "title": "cyano‐driven solvation structure reconstruction and interfacial passivation for 4.5 v solid‐state lithium metal batteries",
+      "published_at": "2026-09-09",
+      "doi": "10.1002/ange.3609669"
+    },
+    {
+      "id": "pap_8rti710q9eaj",
+      "title": "polypyrrole as dissociation promoter and interface stabilizer of solid polymer electrolytes for solid‐state li metal batteries",
+      "published_at": "2026-10-08",
+      "doi": "10.1002/adma.75225"
+    },
+    {
+      "id": "pap_gug0w6ic4s2x",
+      "title": "a synergistically interlocked ultrathin yet robust composite electrolyte for solid‐state lithium metal batteries",
+      "published_at": "2026-01-08",
+      "doi": "10.1002/adfm.73857"
+    },
+    {
+      "id": "pap_czto6mu29n76",
+      "title": "high-performance composite electrolytes for solid-state lithium metal batteries: enhancing ionic conductivity and interfacial compatibility through polyvinylpyrrolidone blending and inorganic filler incorporation",
+      "published_at": "2026-01-21",
+      "doi": "10.1016/j.jpowsour.2026.239382"
+    }
+  ]
+}

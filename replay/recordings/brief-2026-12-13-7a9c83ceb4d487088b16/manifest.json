@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "saved": "2026-12-14T03:07:24.655135+00:00",
+  "searches": 0,
+  "event_count": 1617,
+  "event_gaps": 0,
+  "terminal_event": true,
+  "checksums": {
+    "answer.md": "a37cf1d88d5ff1d40c6c1bff520ba6ced8eaa7ecca76a485149a3f3fbb75cd6f",
+    "artifacts/01-solid_state_lithium_metal_brief.md": "3676eafe4e99a7e1047283753cd83a051ed337108831f20d157e4922efd07c4b",
+    "artifacts/02-solid_state_lithium_metal_evidence.csv": "f4f34ca7f9dacf54b3351da51e47b75f75c4f59153c20115a0d510068230b363",
+    "create-request.json": "5befb5f2ee81663d8f0c4351a2b2b5264dbd8b489ea5377ac10d758a1af4f76a",
+    "create.json": "128d42c597ba9775ed1159dfe556722cbf57a76419b47f2a1eb81f4f0eb0da39",
+    "events.jsonl": "5db2fb6cb8e0290fe043e07ebdd1405ba6fafabc76e2a57250f59dc41a3c0f4f",
+    "journal_article-meta.json": "059c1973978bc09ea55500864c570244df947ee3e08c7499b1f21dc3fbcaf7d4",
+    "journal_article-request.json": "aaf5de74e80ddf02b4027eb7fe87254e9f9459bee099c81e3261fb18856ceea2",
+    "journal_article.json": "52d3bb418c6db7d00756d2a09793e10f605c6ecf805be23d8abb8f908afb1b4a",
+    "settings.json": "7c4aee36f8aef50f1b5cd5e47bf999d990a2cfdfb3eedf74e992a40201b063f4",
+    "sources.json": "edf8b263491a41914a4ac4c134263d77f6d6cd95947a0905084800333b562534",
+    "task.json": "a694a15f938baf46608c5cadd4d5af119a4c8de3903a17d72b32a2b904506924"
+  }
+}

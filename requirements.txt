@@ -1,0 +1,3 @@
+# Install dependencies for both Streamlit apps and the offline tests.
+-r app/requirements.txt
+-r replay/requirements.txt

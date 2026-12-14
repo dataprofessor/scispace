@@ -1,0 +1,2 @@
+# Preserve the exact bytes used by the replay checksums on every operating system.
+replay/recordings/** -text

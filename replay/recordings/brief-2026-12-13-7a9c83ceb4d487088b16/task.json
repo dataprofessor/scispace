@@ -1,0 +1,29 @@
+{
+  "id": "demo-120",
+  "status": "completed",
+  "runs": {
+    "data": [
+      {
+        "status": "completed",
+        "created_at": "2026-12-14T03:05:50.698584Z",
+        "completed_at": "2026-12-14T03:07:23.821393Z",
+        "usage": {
+          "cost": 0.267319
+        },
+        "output": {
+          "text": "None of the 19 records reports a stack pressure, so none can be confirmed as meeting the 5 MPa limit. I read the abstracts (retrieved by DOI) for all 19 records. Two of them, pap_p2f5dagyg310 and pap_70peygvy7k1a, came back truncated, so the brief treats their abstracts as incomplete. Eleven records are experimental papers and eight are reviews or accounts. The brief has the three takeaways, evidence table, gaps, next steps and meeting question, and the CSV has one row per source.\n\n- **5 MPa check:** 0 of 19 verified as at or below 5 MPa, 0 shown to exceed it, and 19 undetermined. The one MPa figure in an experimental abstract, 19.40 MPa for pap_4okicxspubhq, is the electrolyte's mechanical strength, not a cell pressure [1]. The review pap_syz5muzcja4q discusses regulated stack pressure but gives no value [2].\n- **Cycling:** the longest results are for polymer or composite electrolytes. pap_mq9kzgn4jj35 reports more than 13,000 cycles at 1800 mA/g [3], and pap_psj1bgwg1ta7 reports 90.5% retention after 1500 cycles [4]. The tests differ in cathode, C-rate, temperature and retention basis, so the numbers are not comparable. pap_psj1bgwg1ta7 is a solvent-lean PVDF system, so it is only quasi-solid.\n- **Practical cells:** pap_ryu2wiy8c1qt reports a 5 µm electrolyte, 5.4 mAh cm⁻² and 573 Wh/kg in a pouch cell [5]. pap_04mwg9oon0m5 reports a 10 µm electrolyte and 521.6 Wh/kg [6]. Neither gives a lithium thickness value or a pressure.\n- **Lithium thickness:** no record gives a numeric value. The thicknesses of 5, 10 and 40 µm in the abstracts are electrolyte thicknesses.\n- **Chemistry coverage:** the experimental records are all polymer or composite polymer systems. Sulfide, halide and garnet systems appear only in reviews.\n\nThe meeting question is whether the pouch-cell results were obtained at or below 5 MPa with a stated lithium thickness. If the full texts don't say, it asks whether we should require both numbers before a result enters our benchmark.\n\nI assumed the 5 MPa limit applies to stack or cell pressure. I did not read full texts, so every \"Unknown\" means the abstract is silent, not that the paper is.",
+          "artifacts": [
+            {
+              "name": "solid_state_lithium_metal_brief.md",
+              "id": "demo-120-file-0"
+            },
+            {
+              "name": "solid_state_lithium_metal_evidence.csv",
+              "id": "demo-120-file-1"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
