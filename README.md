@@ -21,11 +21,11 @@
 Install [Python 3.12](https://www.python.org/downloads/) and [Git](https://git-scm.com/downloads). You need internet access for the initial setup. No SciSpace account is needed for Replay or Practice.
 
 ```sh
-git clone https://github.com/dataprofessor/scispace-starter.git
-cd scispace-starter
+git clone https://github.com/dataprofessor/scispace.git
+cd scispace
 ```
 
-Without Git, use **Code → Download ZIP**, extract it and open a terminal in the folder containing `replay`. [Download this starter ZIP](https://github.com/dataprofessor/scispace-starter/archive/refs/heads/main.zip).
+Without Git, use **Code → Download ZIP**, extract it and open a terminal in the folder containing `replay`. [Download this starter ZIP](https://github.com/dataprofessor/scispace/archive/refs/heads/main.zip).
 
 **macOS or Linux**
 
