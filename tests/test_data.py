@@ -37,6 +37,12 @@ class Inputs(unittest.TestCase):
         rows = select_papers(entries, date(2026, 6, 17), date(2026, 12, 13))
         self.assertEqual([r["id"] for r in rows], ["0", "2"])
 
+    def test_pressure_guidance_is_specific_to_stack_pressure(self):
+        for question in ("How was blood pressure measured?", "How does air pressure vary?"):
+            self.assertNotIn("cycling pressure", task_body(question, [])["input"]["query"])
+        for question in ("Stack pressure during cycling?", "What stack-pressure limits apply?"):
+            self.assertIn("cycling pressure", task_body(question, [])["input"]["query"])
+
     def test_long_prompt_preserves_short_abstract(self):
         rows = [{"id": i, "title": "Study", "summary": "x" * 1500} for i in range(43)]
         rows[0]["summary"] = "Short but useful"
