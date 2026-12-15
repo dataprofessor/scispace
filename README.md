@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | Investigate my own question | [SciSpace API app](#run-your-own-research) | Search current papers and generate a report with your API key |
 | Reproduce the video | [Replay](#quickstart) | Explore the saved report, evidence table and gap map |
-| Learn the workflow | [Practice](#practice-without-a-key) | Edit a prompt and simulate a Task using saved papers |
+| Learn the workflow | [Practice (optional)](#optional-practice-without-a-key) | Edit a prompt and simulate a Task using saved papers |
 
 **New to Python?** The [step-by-step walkthrough](START-HERE.md) includes Windows instructions, checkpoints and troubleshooting. The Streamlit window is titled **R&D Intelligence Hub**.
 
@@ -20,12 +20,14 @@
 
 Install [Python 3.12](https://www.python.org/downloads/) and [Git](https://git-scm.com/downloads). You need internet access for the initial setup. No SciSpace account is needed for Replay or Practice.
 
+Open a terminal or PowerShell in the folder where you want to keep the project. Clone the repository and enter the project folder.
+
 ```sh
 git clone https://github.com/dataprofessor/scispace.git
 cd scispace
 ```
 
-Without Git, use **Code → Download ZIP**, extract it and open a terminal in the folder containing `replay`. [Download this starter ZIP](https://github.com/dataprofessor/scispace/archive/refs/heads/main.zip).
+Continue in the same terminal with the commands for your operating system.
 
 **macOS or Linux**
 
@@ -63,7 +65,7 @@ Each folder includes its own `requirements.txt`.
 
 **Following the video?** The original command `python -m streamlit run app.py` inside `replay/` still opens the same [dashboard](replay/dashboard.py). The terminal script `python replay.py` checks the numbers.
 
-## Practice without a key
+## Optional: Practice without a key
 
 Press Ctrl+C to stop Streamlit. Stay in `replay/` and run the following in your activated environment.
 
