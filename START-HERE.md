@@ -4,7 +4,14 @@ Use [app/streamlit_app.py](app/streamlit_app.py) to [research your own topic](#4
 
 ## 1. Start with saved data
 
-[Clone or download the repository](README.md#quickstart), then open a terminal in the folder containing `replay`. Use Python 3.12. The first installation needs internet access. The replay uses the included files and requires no SciSpace account, key or credits.
+Install [Git](https://git-scm.com/downloads) and [Python 3.12](https://www.python.org/downloads/). The initial setup needs internet access. Replay uses the included files and requires no SciSpace account, key or credits.
+
+Open a terminal or PowerShell and run these commands once. If you already cloned the project, start in the `scispace` folder and skip this block.
+
+```sh
+git clone https://github.com/dataprofessor/scispace.git
+cd scispace
+```
 
 On macOS or Linux, run
 
@@ -27,7 +34,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m streamlit run streamlit_app.py --server.address 127.0.0.1
 ```
 
-Open the local URL printed by Streamlit, normally http://127.0.0.1:8501/. Your terminal must keep running. Press Ctrl+C there to stop. If the records are missing, extract the full ZIP and check that the recordings folder sits beside streamlit_app.py.
+Open the local URL printed by Streamlit, normally http://127.0.0.1:8501/. Your terminal must keep running. Press Ctrl+C there to stop. If the records are missing, check that `replay/recordings/` is present in your clone and that you ran the commands from `replay/`.
 
 ## 2. Reproduce the checkpoints
 
