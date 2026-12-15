@@ -75,6 +75,8 @@ Choose **Practice Search**, set the number of papers to two, edit your question 
 
 ## Run your own research
 
+[Sign up for the SciSpace API](https://platform.scispace.com/?via=apidataprofessor) to get $5 in free credits with a new account. You can use Replay and Practice without an account.
+
 Use the Search API to find papers on your topic, then ask the Task API to compare the evidence. [Set your API key](START-HERE.md#4-run-your-own-question) as `SCISPACE_API_KEY`. From the repository root in an activated Python 3.12 environment, run
 
 ```sh
