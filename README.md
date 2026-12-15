@@ -14,8 +14,6 @@
 | Reproduce the video | [Replay](#quickstart) | Explore the saved report, evidence table and gap map |
 | Learn the workflow | [Practice (optional)](#optional-practice-without-a-key) | Edit a prompt and simulate a Task using saved papers |
 
-**New to Python?** The [step-by-step walkthrough](START-HERE.md) includes Windows instructions, checkpoints and troubleshooting. The Streamlit window is titled **R&D Intelligence Hub**.
-
 ## Quickstart
 
 Install [Python 3.12](https://www.python.org/downloads/) and [Git](https://git-scm.com/downloads). You need internet access for the initial setup. No SciSpace account is needed for Replay or Practice.
@@ -73,13 +71,17 @@ Press Ctrl+C to stop Streamlit. Stay in `replay/` and run the following in your 
 python -m streamlit run practice.py --server.address 127.0.0.1
 ```
 
-Choose **Practice Search**, set the number of papers to two, edit your question and inspect the resulting prompt. **Practice Task** and **Check status** simulate submission and completion. No new scientific answer is generated. [Windows practice commands](START-HERE.md#3-practice-without-spending-credits)
+On Windows, replace `python` with `.\.venv\Scripts\python.exe`.
+
+Choose **Practice Search**, set the number of papers to two, edit your question and inspect the resulting prompt. **Practice Task** and **Check status** simulate submission and completion. No new scientific answer is generated.
 
 ## Run your own research
 
 [Sign up for the SciSpace API](https://platform.scispace.com/?via=apidataprofessor) to get $5 in free credits with a new account. You can use Replay and Practice without an account.
 
-Use the Search API to find papers on your topic, then ask the Task API to compare the evidence. [Set your API key](START-HERE.md#4-run-your-own-question) as `SCISPACE_API_KEY`. From the repository root in an activated Python 3.12 environment, run
+Use the Search API to find papers on your topic, then ask the Task API to compare the evidence. Create a project key in the [SciSpace dashboard](https://platform.scispace.com/dashboard). Set `SCISPACE_API_KEY` in the terminal that will launch Streamlit. Keep the key out of your code.
+
+If you followed the quickstart, stop Streamlit with Ctrl+C and run `cd ..` from `replay/` to return to the repository root. In your activated Python 3.12 environment, run
 
 ```sh
 python -m pip install -r app/requirements.txt
@@ -153,7 +155,9 @@ Task costs vary. Check the [SciSpace dashboard](https://platform.scispace.com/da
 
 ## Tests and troubleshooting
 
-Run `python -m unittest discover -s tests -v` from the repository root with the replay environment active. On Windows use `.\replay\.venv\Scripts\python.exe` in place of `python`. The tests simulate API responses. See [common setup problems](START-HERE.md#troubleshooting).
+Run `python -m unittest discover -s tests -v` from the repository root with the replay environment active. On Windows use `.\replay\.venv\Scripts\python.exe` in place of `python`. The tests simulate API responses.
+
+If Streamlit can’t find your key, restart it from the terminal where you set `SCISPACE_API_KEY`. If the port is busy, append `--server.port 8502` to the launch command.
 
 ## License and data
 
