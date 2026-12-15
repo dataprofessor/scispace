@@ -6,11 +6,15 @@
 
 ![The R&D Intelligence Hub opens the Morning Brief, compares pouch-cell evidence and explores a question about durability.](docs/hub-walkthrough.gif)
 
+## Get your API key
+
+[Sign up for the SciSpace API](https://platform.scispace.com/?via=apidataprofessor), then create a project key in your dashboard. New accounts get $5 in free credits. Replay and Practice work without a key.
+
 ## Choose your starting point
 
 | I want to… | Start here | What happens |
 | --- | --- | --- |
-| Investigate my own question | [SciSpace API app](#run-your-own-research) | Search current papers and generate a report with your API key |
+| Investigate my own question | [SciSpace API app](#run-your-own-research) | Search current papers and generate a report with your [API key](https://platform.scispace.com/?via=apidataprofessor) |
 | Reproduce the video | [Replay](#quickstart) | Explore the saved report, evidence table and gap map |
 | Learn the workflow | [Practice (optional)](#optional-practice-without-a-key) | Edit a prompt and simulate a Task using saved papers |
 
@@ -76,8 +80,6 @@ On Windows, replace `python` with `.\.venv\Scripts\python.exe`.
 Choose **Practice Search**, set the number of papers to two, edit your question and inspect the resulting prompt. **Practice Task** and **Check status** simulate submission and completion. No new scientific answer is generated.
 
 ## Run your own research
-
-[Sign up for the SciSpace API](https://platform.scispace.com/?via=apidataprofessor) to get $5 in free credits with a new account. You can use Replay and Practice without an account.
 
 Use the Search API to find papers on your topic, then ask the Task API to compare the evidence. Create a project key in the [SciSpace dashboard](https://platform.scispace.com/dashboard). Set `SCISPACE_API_KEY` in the terminal that will launch Streamlit. Keep the key out of your code.
 
