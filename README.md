@@ -8,7 +8,13 @@
 
 ## Get your API key
 
-[Sign up for the SciSpace API](https://platform.scispace.com/?via=apidataprofessor), then create a project key in your dashboard. New accounts get $5 in free credits. Replay and Practice work without a key.
+1. [Sign up for the SciSpace API](https://platform.scispace.com/?via=apidataprofessor) or sign in. New accounts get $5 in free credits.
+2. Open the [SciSpace dashboard](https://platform.scispace.com/dashboard) and select your project.
+3. Go to **API Keys** and select **New API key**.
+4. Give the key a name, such as `streamlit-research-app`, choose an expiration date, and create the key.
+5. Copy the key and save it in a password manager. When you [run the live app](#run-your-own-research), set it as the `SCISPACE_API_KEY` environment variable.
+
+For screenshots, see the [SciSpace API key guide](https://platform.scispace.com/docs/api-keys).
 
 ## Choose your starting point
 
@@ -81,7 +87,7 @@ Choose **Practice Search**, set the number of papers to two, edit your question 
 
 ## Run your own research
 
-Use the Search API to find papers on your topic, then ask the Task API to compare the evidence. Create a project key in the [SciSpace dashboard](https://platform.scispace.com/dashboard). Set `SCISPACE_API_KEY` in the terminal that will launch Streamlit. Keep the key out of your code.
+Use the Search API to find papers on your topic, then ask the Task API to compare the evidence. Set `SCISPACE_API_KEY` to [your project key](#get-your-api-key) in the terminal that will launch Streamlit. Keep the key out of your code.
 
 If you followed the quickstart, stop Streamlit with Ctrl+C and run `cd ..` from `replay/` to return to the repository root. In your activated Python 3.12 environment, run
 
